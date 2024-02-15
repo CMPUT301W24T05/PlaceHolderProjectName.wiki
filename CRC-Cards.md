@@ -124,3 +124,12 @@
 | Scanned by an attendee| attendee|
 | Links to an event poster| Event Poster |
 | | |
+
+### Back Button
+| Responsibility | Collaborator|
+|----------|----------|
+| Keep most recent pages in a stack||
+| Add a visited page to the stack | |
+| Pop element from stack to go back to another page| |
+
+
