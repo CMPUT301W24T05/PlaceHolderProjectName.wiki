@@ -57,6 +57,10 @@ Activities
 |---------------------------------------------------------------|----------------------------|
 | Collects users notifications and adapts the array into a list | User, Events, Notification |
 
+User Classes
+=============
+
+
 ### Organizer
 | Responsibility | Collaborator|
 |----------|----------|
@@ -95,6 +99,10 @@ Activities
 | Delete event| |
 | Represent Event| |
 |  | |
+
+Functionality Classes
+======================
+
 
 ### Event
 | Responsibility | Collaborator|
