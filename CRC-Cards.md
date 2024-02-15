@@ -135,13 +135,12 @@ Activities
 Databases
 =========
 
-### Profile Database
+### DatabaseManager
 | Responsibility | Collaborator|
 |----------|----------|
-|Generate and store a user hashkey on startup|Profile|
-|Store users profile, as well as profile picture|Profile|
-|Store a users permissions|Profile|
-|Store a users created events|Events,Profile|
+|Stores database capabilities |ProfileTable|
+|Assists with uploading/downloading data|EventTable|
+|Manages the firebase connection/authentication|ImageTable|
 
 
 
