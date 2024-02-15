@@ -5,6 +5,7 @@ Welcome to the PlaceHolderProjectName wiki!
 * Cameron Jubinville
 * Anthony Mirza
 * Zongxin Liu
+* Tolu Lajide
 
 ## Project Part 2 Deliverables
 * Add deliverable here
