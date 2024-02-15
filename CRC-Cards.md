@@ -32,9 +32,9 @@
 | Responsibility | Collaborator|
 |----------|----------|
 | 1. Check into Event |QRcode |
-| 2. Have a profile | |
-| 3. Edit the profile| |
-| 4. Receive Notifications| |
+| 2. Have a profile | Profile|
+| 3. Edit the profile| Profile|
+| 4. Receive Notifications| Notifications|
 | 5. View event details | Event|
 | 6. Generate auto Profile Picture| Profile|
 | 7. View Event announcements |Announcement |
