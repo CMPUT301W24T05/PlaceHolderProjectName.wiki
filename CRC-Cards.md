@@ -165,3 +165,9 @@ Databases
 |Stores announcements/Milestones||
 |Stores event pointers (points to the image in the imageTable||
 |Contains a list of profile hashes of everyone who checked into the event||
+
+### ImageTable
+| Responsibility | Collaborator|
+|----------|----------|
+|Pictures are stored with a generated hashcode as ID|DatabaseManager|
+|ProfileTable and EventTable point towards the image hashes||
