@@ -153,5 +153,15 @@ Databases
 |Stores a list of which event the user created (for organizer permissions)||
 |Stores the Users notifications||
 
-
-
+### EventTable
+| Responsibility | Collaborator|
+|----------|----------|
+|Responsible for storing event information|Event|
+|Stores the event's hashcode ID|DatabaseManager|
+|Stores all events (with ID as prior mentioned hashcode)||
+|Stores Event description||
+|Stores event location||
+|Stores event time/date||
+|Stores announcements/Milestones||
+|Stores event pointers (points to the image in the imageTable||
+|Contains a list of profile hashes of everyone who checked into the event||
