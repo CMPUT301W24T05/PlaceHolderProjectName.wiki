@@ -5,6 +5,15 @@
 | Links them to pages that create, view or join an event | Events        |
 | Links them to notification page                        | Notifications | 
 
+### NotifActivity
+| Responsibilities                  | Collaborators           |
+|-----------------------------------|-------------------------|
+| Displays the users’ notifications | User, NotifArrayAdapter |
+
+### NotifArrayAdapter
+| Responsibilities                                              | Collaborators              |
+|---------------------------------------------------------------|----------------------------|
+| Collects users notifications and adapts the array into a list | User, Events, Notification |
 
 ### Organizer
 | Responsibility | Collaborator|
