@@ -25,6 +25,21 @@ Activities
 |Displays button to delete images|ProfileTable|
 |Points to its corresponding pages|Event / EventTable|
 
+###OrganizerActivity
+| Responsibility | Collaborator|
+|----------|----------|
+|Handle updates to event details|Organizer|
+|Display QR codes|Attendee|
+|Display map to view check-in locations of attendees|ProfileTable|
+|Display the event management page|ImageTable|
+||Profile|
+||Image|
+||QR code|
+
+### AttendeeActivity
+| Responsibility | Collaborator|
+|----------|----------|
+|Display the attendees page||
 
 ### NotifActivity
 | Responsibilities                  | Collaborators           |
