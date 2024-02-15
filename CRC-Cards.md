@@ -25,7 +25,7 @@ Activities
 |Displays button to delete images|ProfileTable|
 |Points to its corresponding pages|Event / EventTable|
 
-###OrganizerActivity
+### OrganizerActivity
 | Responsibility | Collaborator|
 |----------|----------|
 |Handle updates to event details|Organizer|
@@ -39,7 +39,13 @@ Activities
 ### AttendeeActivity
 | Responsibility | Collaborator|
 |----------|----------|
-|Display the attendees page||
+|Display the attendees page|Attendee|
+|Display the event poster and event details|Announcement|
+|Allow attendee to swipe left / right to view different fragments|EventTable|
+|Displays announcements and notifications|Event|
+|Display the profiel button for attendee to edit their profile|ProfileTable|
+||Profile|
+||Back Button|
 
 ### NotifActivity
 | Responsibilities                  | Collaborators           |
