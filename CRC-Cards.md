@@ -15,6 +15,17 @@ Activities
 |Points them to fragments that edit the event|EventTable|
 |View milestones|Milestone|
 
+### Admin Activity
+| Responsibility | Collaborator|
+|----------|----------|
+|Display button to browse events|Administrator|
+|Display button to browse profiles|Image|
+|Display Button to browse images |ImageTable|
+|Displays button to delete events|Profile|
+|Displays button to delete images|ProfileTable|
+|Points to its corresponding pages|Event / EventTable|
+
+
 ### NotifActivity
 | Responsibilities                  | Collaborators           |
 |-----------------------------------|-------------------------|
