@@ -56,15 +56,17 @@
 | Links to a QR code | |
 
 
-### Event Poster
-| Responsibility | Collaborator|
-|----------|----------|
-| Can be uploaded by an organizer| Attendee |
-| Generated default| organizer|
-| Related to a QR code| QR code |
-| Can be viewed by attendees| |
-|  | |
+### Image
+| Responsibilities                            | Collaborators  |
+|---------------------------------------------|----------------|
+| Can be uploaded by a user                   | User           |
+| Is either a profile picture or event poster | Profile, Event |
+| Generated default                           |                |
 
+### ImageDB
+| Responsibilities                                   | Collaborators |
+|----------------------------------------------------|---------------|
+| Stores all event posters and profile picture image | Image         |
 
 ### Notification
 | Responsibility | Collaborator|
