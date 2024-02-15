@@ -27,54 +27,45 @@
 ### Administrator
 | Responsibility | Collaborator|
 |----------|----------|
-| 1. | |
-| 2. | |
-| 3. | |
-| 4. | |
-| 5. | |
-| 6. | |
-| 7. | |
-| 8. | |
-| 9. | |
+| Has a profile | Event poster |
+| Delete event Poster | Event|
+| Browse event poster| Profile|
+| Delete profile| |
+| Browse profile| |
+| Browse event| |
+| Delete event| |
+| Represent Event| |
+|  | |
 
 ### Event
 | Responsibility | Collaborator|
 |----------|----------|
-| 1. | |
-| 2. | |
-| 3. | |
-| 4. | |
-| 5. | |
-| 6. | |
-| 7. | |
-| 8. | |
-| 9. | |
+| Represent Event | Organizer|
+| Contains event information| Attendee|
+| Contains event poster| Event poster |
+| Created by the organizer| QR code |
+| Attended by the attendee| |
+| Links to a QR code | |
+
 
 ### Event Poster
 | Responsibility | Collaborator|
 |----------|----------|
-| 1. | |
-| 2. | |
-| 3. | |
-| 4. | |
-| 5. | |
-| 6. | |
-| 7. | |
-| 8. | |
-| 9. | |
+| Can be uploaded by an organizer| Attendee |
+| Generated default| organizer|
+| Related to a QR code| QR code |
+| Can be viewed by attendees| |
+|  | |
+
 
 ### Notification
 | Responsibility | Collaborator|
 |----------|----------|
-| 1. | |
-| 2. | |
-| 3. | |
-| 4. | |
-| 5. | |
-| 6. | |
-| 7. | |
-| 8. | |
-| 9. | |
+|Can be created by an organizer| |
+| Can be sent to the attendee| |
+| Can be sent to the organizer| |
+| Can contain the announcement | |
+| Can contain milestone | |
 
 ### Profile
 | Responsibility | Collaborator|
