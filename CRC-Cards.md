@@ -72,10 +72,6 @@
 | Is either a profile picture or event poster | Profile, Event |
 | Generated default                           |                |
 
-### ImageDB
-| Responsibilities                                   | Collaborators |
-|----------------------------------------------------|---------------|
-| Stores all event posters and profile picture image | Image         |
 
 ### Notification
 | Responsibility | Collaborator|
