@@ -83,15 +83,10 @@
 ### Milestone
 | Responsibility | Collaborator|
 |----------|----------|
-| 1. | |
-| 2. | |
-| 3. | |
-| 4. | |
-| 5. | |
-| 6. | |
-| 7. | |
-| 8. | |
-| 9. | |
+| Represent Milestone | Organizer |
+| Sent as a notification to the organizer | Notification|
+| | |
+
 
 ### Announcement
 | Responsibility | Collaborator|
