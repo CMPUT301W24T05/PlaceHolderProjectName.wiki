@@ -8,7 +8,7 @@ Activities
 | Points them to pages that create, view or join an event | EventTable   |
 | Points them to notification page                        | NotifActivity| 
 
-###EventActivity
+### EventActivity
 | Responsibility | Collaborator|
 |----------|----------|
 |Displays Event|Event|
