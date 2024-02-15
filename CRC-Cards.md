@@ -1,3 +1,6 @@
+Activities
+=============
+
 ### HomeActivity
 | Responsibilities                                       | Collaborators |
 |--------------------------------------------------------|---------------|
