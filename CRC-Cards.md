@@ -52,10 +52,6 @@ Activities
 |-----------------------------------|-------------------------|
 | Displays the users’ notifications | User, NotifArrayAdapter |
 
-### NotifArrayAdapter
-| Responsibilities                                              | Collaborators              |
-|---------------------------------------------------------------|----------------------------|
-| Collects users notifications and adapts the array into a list | User, Events, Notification |
 
 User Classes
 =============
