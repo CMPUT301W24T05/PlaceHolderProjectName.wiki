@@ -8,6 +8,13 @@ Activities
 | Points them to pages that create, view or join an event | EventTable   |
 | Points them to notification page                        | NotifActivity| 
 
+###EventActivity
+| Responsibility | Collaborator|
+|----------|----------|
+|Displays Event|Event|
+|Points them to fragments that edit the event|EventTable|
+|View milestones|Milestone|
+
 ### NotifActivity
 | Responsibilities                  | Collaborators           |
 |-----------------------------------|-------------------------|
