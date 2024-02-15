@@ -66,26 +66,22 @@ User Classes
 |----------|----------|
 | 1. Represent Event | QRcode|
 | 2. Has a profile | Attendee|
-| 3. Generate a QR code for check-in | Administrator|
-| 4. Reuse an existing QR code for check-in | Event Poster|
+| 3. Generate a QR code (Either for checkin or poster)| Administrator|
+| 4.  | Event Poster|
 | 5. View a list of attendees who checked in at the event|Map|
 | 6. Send notifications to attendees through the app| Profile|
 | 7. Upload an event poster |  |
 |8. Sees a map where attendees are checking in from | |
-|9. Tracks how many times an attendee has checked into the event | |
 
 ### Attendee
 | Responsibility | Collaborator|
 |----------|----------|
-| 1. Check into Event |QRcode |
-| 2. Have a profile | Profile|
-| 3. Edit the profile| Profile|
-| 4. Receive Notifications| Notifications|
-| 5. View event details | Event|
-| 6. Generate auto Profile Picture| Profile|
-| 7. View Event announcements |Announcement |
-| 8. | |
-| 9. | |
+| Check into Event |QRcode |
+| Has a profile | Profile|
+| Edit the profile| Profile|
+| Receive Notifications| Notifications|
+| View event details | Event|
+| View Event announcements |Announcement |
 
 ### Administrator
 | Responsibility | Collaborator|
@@ -97,8 +93,6 @@ User Classes
 | Browse profile| |
 | Browse event| |
 | Delete event| |
-| Represent Event| |
-|  | |
 
 Functionality Classes
 ======================
