@@ -4,9 +4,9 @@ Activities
 ### HomeActivity
 | Responsibilities                                       | Collaborators |
 |--------------------------------------------------------|---------------|
-| Displays the users’ homepage                           | User          |
-| Links them to pages that create, view or join an event | Events        |
-| Links them to notification page                        | Notifications | 
+| Displays the users’ homepage                           | ProfileTable  |
+| Points them to pages that create, view or join an event | EventTable   |
+| Points them to notification page                        | NotifActivity| 
 
 ### NotifActivity
 | Responsibilities                  | Collaborators           |
