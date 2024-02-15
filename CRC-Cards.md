@@ -1,4 +1,12 @@
- ### Organizer
+### HomeActivity
+| Responsibilities                                       | Collaborators |
+|--------------------------------------------------------|---------------|
+| Displays the users’ homepage                           | User          |
+| Links them to pages that create, view or join an event | Events        |
+| Links them to notification page                        | Notifications | 
+
+
+### Organizer
 | Responsibility | Collaborator|
 |----------|----------|
 | 1. Represent Event | QRcode|
