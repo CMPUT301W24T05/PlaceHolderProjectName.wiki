@@ -10,3 +10,107 @@
 | 7. Upload an event poster |  |
 |8. Sees a map where attendees are checking in from | |
 |9. Tracks how many times an attendee has checked into the event | |
+
+### Attendee
+| Responsibility | Collaborator|
+|----------|----------|
+| 1. | |
+| 2. | |
+| 3. | |
+| 4. | |
+| 5. | |
+| 6. | |
+| 7. | |
+| 8. | |
+| 9. | |
+
+### Administrator
+| Responsibility | Collaborator|
+|----------|----------|
+| 1. | |
+| 2. | |
+| 3. | |
+| 4. | |
+| 5. | |
+| 6. | |
+| 7. | |
+| 8. | |
+| 9. | |
+
+### Event
+| Responsibility | Collaborator|
+|----------|----------|
+| 1. | |
+| 2. | |
+| 3. | |
+| 4. | |
+| 5. | |
+| 6. | |
+| 7. | |
+| 8. | |
+| 9. | |
+
+### Event Poster
+| Responsibility | Collaborator|
+|----------|----------|
+| 1. | |
+| 2. | |
+| 3. | |
+| 4. | |
+| 5. | |
+| 6. | |
+| 7. | |
+| 8. | |
+| 9. | |
+
+### Notification
+| Responsibility | Collaborator|
+|----------|----------|
+| 1. | |
+| 2. | |
+| 3. | |
+| 4. | |
+| 5. | |
+| 6. | |
+| 7. | |
+| 8. | |
+| 9. | |
+
+### Profile
+| Responsibility | Collaborator|
+|----------|----------|
+| 1. | |
+| 2. | |
+| 3. | |
+| 4. | |
+| 5. | |
+| 6. | |
+| 7. | |
+| 8. | |
+| 9. | |
+
+### Milestone
+| Responsibility | Collaborator|
+|----------|----------|
+| 1. | |
+| 2. | |
+| 3. | |
+| 4. | |
+| 5. | |
+| 6. | |
+| 7. | |
+| 8. | |
+| 9. | |
+
+### Announcement
+| Responsibility | Collaborator|
+|----------|----------|
+| 1. | |
+| 2. | |
+| 3. | |
+| 4. | |
+| 5. | |
+| 6. | |
+| 7. | |
+| 8. | |
+| 9. | |
