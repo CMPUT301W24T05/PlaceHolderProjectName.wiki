@@ -131,6 +131,10 @@ Activities
 | Add a visited page to the stack | |
 | Pop element from stack to go back to another page| |
 
+
+Databases
+=========
+
 ### Profile Database
 | Responsibility | Collaborator|
 |----------|----------|
