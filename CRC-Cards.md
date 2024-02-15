@@ -1,3 +1,6 @@
-## Responsibilities    Collaborators
+ ### Class name
 
-# Method               Class
+| Responsibilities  | Collaborators |
+| ------------- | ------------- |
+| Content Cell  | Content Cell  |
+| Content Cell  | Content Cell  |
