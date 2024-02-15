@@ -142,5 +142,16 @@ Databases
 |Assists with uploading/downloading data|EventTable|
 |Manages the firebase connection/authentication|ImageTable|
 
+### ProfileTable
+| Responsibility | Collaborator|
+|----------|----------|
+|Responsible for storing a users profile information |Profile|
+|Stores the user's profile doc ID as a hashcode|DatabaseManager|
+|Stores user's profile picture (points to a doc in ImageTable)|ImageTable|
+|Stores user's Homepage, ContactInfo as strings||
+|Stores a bool which checks if user is admin||
+|Stores a list of which event the user created (for organizer permissions)||
+|Stores the Users notifications||
+
 
 
