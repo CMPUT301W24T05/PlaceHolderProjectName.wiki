@@ -132,4 +132,11 @@
 | Add a visited page to the stack | |
 | Pop element from stack to go back to another page| |
 
+### Profile Database
+|----------|----------|
+|Generate and store a user hashkey on startup|Profile|
+|Store users profile, as well as profile picture|Profile|
+|Store a users permissions|Profile|
+|Store a users created events|Events,Profile|
+
 
