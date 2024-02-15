@@ -91,12 +91,7 @@
 ### Announcement
 | Responsibility | Collaborator|
 |----------|----------|
-| 1. | |
-| 2. | |
-| 3. | |
-| 4. | |
-| 5. | |
-| 6. | |
-| 7. | |
-| 8. | |
-| 9. | |
+| Created by the organizer| Notification |
+| Sends as a notification to the attendee| attendee|
+| | Organizer |
+| | |
