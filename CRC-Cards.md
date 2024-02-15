@@ -1,10 +1,10 @@
- ### Class name
-| Column 1 | Column 2 |
+ ### Organizer
+| Responsibility | Collaborator|
 |----------|----------|
-| Row 1, Col 1 | Row 1, Col 2 |
-| Row 2, Col 1 | Row 2, Col 2 |
-| Row 3, Col 1 | Row 3, Col 2 |
-| Row 4, Col 1 | Row 4, Col 2 |
-| Row 5, Col 1 | Row 5, Col 2 |
-| Row 6, Col 1 | Row 6, Col 2 |
+| 1. Represent Event | QRcode|
+| 2. Has a profile | Attendee|
+| 3. Create a event | Administrator|
+| Row 4, Col 1 | Event Poster|
+| Row 5, Col 1 | Map |
+| Row 6, Col 1 | Profile|
 | Row 7, Col 1 | Row 7, Col 2 |
