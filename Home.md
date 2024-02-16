@@ -9,4 +9,4 @@ Welcome to the PlaceHolderProjectName wiki!
 
 ## Project Part 2 Deliverables
 * Add deliverable here
-* [Halfway-checkpoint] (https://github.com/CMPUT301W24T05/PlaceHolderProjectName/wiki/Halfway-checkpoint)
+* [Halfway-checkpoint](https://github.com/CMPUT301W24T05/PlaceHolderProjectName/wiki/Halfway-checkpoint)
