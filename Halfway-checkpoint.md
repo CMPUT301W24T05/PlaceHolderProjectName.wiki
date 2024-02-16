@@ -1,7 +1,6 @@
-*  [<US 03.03.04>](https://github.com/CMPUT301W24T05/PlaceHolderProjectName/issues/26) As a user I want to view a list of the events I am attending and the list of events I have organized.
-* [#45] (https://github.com/CMPUT301W24T05/PlaceHolderProjectName/issues/45) In the backend, developers will implement Database Management and Database Functionality
-
-* 
+*  [#45](https://github.com/CMPUT301W24T05/PlaceHolderProjectName/issues/45) In the backend, developers will implement Database Management and Database Functionality
+*  [#46](https://github.com/CMPUT301W24T05/PlaceHolderProjectName/issues/46) In the backend, developers will implement Profile Class and Profile Database Manager.
+* [#47](https://github.com/CMPUT301W24T05/PlaceHolderProjectName/issues/47) In the backend, developers will implement Image Database.
 
 ### Homepage
 * [<US 03.03.03>](https://github.com/CMPUT301W24T05/PlaceHolderProjectName/issues/25) Click on Profile Icon to Update Profile
