@@ -158,6 +158,13 @@ Functionality Classes
 | Links to an event poster| Event Poster |
 | | |
 
+### QRCodeManager
+| Responsibility | Collaborator|
+|Handles generation of QRCodes|QRCode|
+|Hands Scanning for qr code|Organizer|
+|If event info QR, returns the event information|Attendee|
+|If check-in QR, handles the check in of the user into event||
+
 ### EventInfoQRCode
 | Responsibility | Collaborator|
 |Link to evenst description|QRCode|
