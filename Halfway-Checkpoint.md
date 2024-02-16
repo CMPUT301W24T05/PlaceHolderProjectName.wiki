@@ -1,5 +1,7 @@
 [Link to MVP Project Milestone](https://github.com/CMPUT301W24T05/PlaceHolderProjectName/milestone/3)
 
+### Backend
+Issues that are necessary to completer in order to implement the user stories below.
 *  [#45](https://github.com/CMPUT301W24T05/PlaceHolderProjectName/issues/45) In the backend, developers will implement Database Management and Database Functionality
 *  [#46](https://github.com/CMPUT301W24T05/PlaceHolderProjectName/issues/46) In the backend, developers will implement Profile Class and Profile Database Manager.
 * [#47](https://github.com/CMPUT301W24T05/PlaceHolderProjectName/issues/47) In the backend, developers will implement Image Database.
