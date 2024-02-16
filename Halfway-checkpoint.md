@@ -26,6 +26,6 @@
 * [<US 01.03.01>](https://github.com/CMPUT301W24T05/PlaceHolderProjectName/issues/35) Be able to edit event poster
 
 ### Attendee
-* [<US 02.01.01>] 
-* [<US 02.04.01>](https://github.com/CMPUT301W24T05/PlaceHolderProjectName/issues/4)
+* [<US 02.04.01>](https://github.com/CMPUT301W24T05/PlaceHolderProjectName/issues/5) View Event details and Announcements
+* [<US 02.01.01>](https://github.com/CMPUT301W24T05/PlaceHolderProjectName/issues/4) Scan QR code to Check into Event
 
