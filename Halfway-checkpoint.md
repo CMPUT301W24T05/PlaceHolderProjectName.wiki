@@ -5,6 +5,8 @@
 ### Homepage
 * [<US 03.03.03>](https://github.com/CMPUT301W24T05/PlaceHolderProjectName/issues/25) Click on Profile Icon to Update Profile
 * [<US 03.03.04>](https://github.com/CMPUT301W24T05/PlaceHolderProjectName/issues/26) As a user I want to view a list of the events I am attending and the list of events I have organized.
+* [<US 03.03.01>](https://github.com/CMPUT301W24T05/PlaceHolderProjectName/issues/24) Enter Name To Create a Default Account (First Time User).
+* [<US 02.06.01>](https://github.com/CMPUT301W24T05/PlaceHolderProjectName/issues/20) No Login, No Username, No Password.
 
 ### Profile Page
 * [<US 04.07.01>](https://github.com/CMPUT301W24T05/PlaceHolderProjectName/issues/27) Gain Access to Administrator Privilege Page
