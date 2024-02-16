@@ -28,4 +28,4 @@
 ### Attendee
 * [<US 02.04.01>](https://github.com/CMPUT301W24T05/PlaceHolderProjectName/issues/5) View Event details and Announcements
 * [<US 02.01.01>](https://github.com/CMPUT301W24T05/PlaceHolderProjectName/issues/4) Scan QR code to Check into Event
-
+* <US 02.01.02> Scan QR Code and View Event Info
