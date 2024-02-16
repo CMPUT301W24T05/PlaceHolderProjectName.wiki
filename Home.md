@@ -8,5 +8,6 @@ Welcome to the PlaceHolderProjectName wiki!
 * Tolu Lajide
 
 ## Project Part 2 Deliverables
+* [Backlog](https://github.com/orgs/CMPUT301W24T05/projects/1/views/1)
 * [Halfway-checkpoint](https://github.com/CMPUT301W24T05/PlaceHolderProjectName/wiki/Halfway-checkpoint)
 * [CRC-Cards](https://github.com/CMPUT301W24T05/PlaceHolderProjectName/wiki/CRC-Cards)
