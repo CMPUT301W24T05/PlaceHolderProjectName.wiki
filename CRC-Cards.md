@@ -158,6 +158,14 @@ Functionality Classes
 | Links to an event poster| Event Poster |
 | | |
 
+### EventInfoQRCode
+| Responsibility | Collaborator|
+|Link to evenst description|QRCode|
+
+### CheckInQRCode
+| Responsibility | Collaborator|
+|Allow users to check in|QRCode|
+
 ### Back Button
 | Responsibility | Collaborator|
 |----------|----------|
