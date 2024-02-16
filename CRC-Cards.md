@@ -57,13 +57,13 @@ User Classes
 ### Organizer
 | Responsibility | Collaborator|
 |----------|----------|
-| 1. Represent Organizer | QRcode|
-| 2. Has a profile | Attendee|
-| 3. Generate a QR code (Either for checkin or poster)| Administrator|
-| 4. Sees a map where attendees are checking in from | Event Poster|
-| 5. View a list of attendees who checked in at the event|Map|
-| 6. Send notifications to attendees through the app| Profile|
-| 7. Upload an event poster |  |
+|  Represent Organizer | QRcode|
+|  Has a profile | Attendee|
+|  Generate a QR code (Either for checkin or poster)| Administrator|
+|  Sees a map where attendees are checking in from | Event Poster|
+|  View a list of attendees who checked in at the event|Map|
+|  Send notifications to attendees through the app| Profile|
+|  Upload an event poster |  |
 
 ### Attendee
 | Responsibility | Collaborator|
