@@ -14,9 +14,10 @@
 * [<US 02.02.01>](https://github.com/CMPUT301W24T05/PlaceHolderProjectName/issues/14) Upload Profile Picture
 
 ### Admin
-* [<US 04.04.01>]
-* [<US 04.05.01>]
-* [<US 04.06.01>]
+* [<US 04.01.01>](https://github.com/CMPUT301W24T05/PlaceHolderProjectName/issues/11) As an administrator, I want to be able to browse events.
+* [<US 04.02.01>](https://github.com/CMPUT301W24T05/PlaceHolderProjectName/issues/12) As an administrator, I want to be able to browse profiles.
+* [<US 04.03.01>](https://github.com/CMPUT301W24T05/PlaceHolderProjectName/issues/13) As an administrator, I want to be able to browse images.
+
 
 ### Organizer
 * [<US 01.01.01>](https://github.com/CMPUT301W24T05/PlaceHolderProjectName/issues/28) Fill in event details form
