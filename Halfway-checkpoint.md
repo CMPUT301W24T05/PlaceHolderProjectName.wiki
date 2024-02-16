@@ -8,9 +8,9 @@
 * [<US 03.03.04>](https://github.com/CMPUT301W24T05/PlaceHolderProjectName/issues/26) As a user I want to view a list of the events I am attending and the list of events I have organized.
 
 ### Profile Page
-* [<US 04.07.01>] 
-* [<US 02.05.01>]
-* [<US 02.02.03>]
+* [<US 04.07.01>](https://github.com/CMPUT301W24T05/PlaceHolderProjectName/issues/27) Gain Access to Administrator Privilege Page
+* [<US 02.05.01>](https://github.com/CMPUT301W24T05/PlaceHolderProjectName/issues/19) Automatically Generate Profile Picture
+* [<US 02.02.03>] 
 * [<US 02.02.02>]
 * [<US 02.02.01>]
 
@@ -20,12 +20,12 @@
 * [<US 04.06.01>]
 
 ### Organizer
-* [<US 01.01.01>]
-* [<US 01.01.02>]
-* [<US 01.02.02>]
-* [<US 01.03.01>]
+* [<US 01.01.01>](https://github.com/CMPUT301W24T05/PlaceHolderProjectName/issues/28) Fill in event details form
+* [<US 01.01.02>](https://github.com/CMPUT301W24T05/PlaceHolderProjectName/issues/29) Upload event poster
+* [<US 01.02.02>](https://github.com/CMPUT301W24T05/PlaceHolderProjectName/issues/33) As an organizer I want to generate a QR code for attendee
+* [<US 01.03.01>](https://github.com/CMPUT301W24T05/PlaceHolderProjectName/issues/35) Be able to edit event poster
 
 ### Attendee
-* [<US 02.01.01>]
+* [<US 02.01.01>] 
 * [<US 02.04.01>]
 
