@@ -6,7 +6,7 @@
 | Cameron Jubinville| added image database uploading / downloading. worked on event creation in the database as well as ui page |
 | Johnson Trinh | Working on homescreen UI/implementation of the buttons to notification, create events, join events, and profile. Also working on notification page|
 | Zongxin Liu | Worked on <US 04.07.01> and create Profile Creation page. Used ImagePicker Library from GitHub to allow users to upload profile pictures from their phone gallery or camera. Created the main page for the Administrator. Began to display the default picture and upload the new picture to database |
-| Tolu Lajide | Worked on US 01.02.03 and created the QR code and QR manager class to generate QR codes that create QRcodes that are encoded with the event id of the event to which it refers |
+| Tolu Lajide | Worked on US 01.02.03 and created the QR code and QR manager class to generate QR codes that create QRcodes that are encoded with the event id of the event to which it refers. Used ZXing libraries to implement this |
 | Row 6, Col 1 | Row 6, Col 2 |
 
 ## Week of Feb 27th
