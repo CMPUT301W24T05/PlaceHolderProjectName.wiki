@@ -8,3 +8,14 @@
 | Zongxin Liu | Worked on <US 04.07.01> and create Profile Creation page. Used ImagePicker Library from GitHub to allow users to upload profile pictures from their phone gallery or camera. Created the main page for the Administrator. Began to display the default picture and upload the new picture to database |
 | Row 5, Col 1 | Row 5, Col 2 |
 | Row 6, Col 1 | Row 6, Col 2 |
+
+## Week of Feb 27th
+
+| Person  | Task   |
+|------------|------------|
+| Row 1, Col 1 | Row 1, Col 2 |
+| Row 2, Col 1 | Row 2, Col 2 |
+| Row 3, Col 1 | Row 3, Col 2|
+| Row 4, Col 1 | Row 4, Col 2 |
+| Row 5, Col 1 | Row 5, Col 2 |
+| Row 6, Col 1 | Row 6, Col 2 |
