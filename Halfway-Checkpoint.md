@@ -14,16 +14,9 @@ Issues that are necessary to complete in order to implement the user stories bel
 
 ### Profile Page
 * [<US 04.07.01>](https://github.com/CMPUT301W24T05/PlaceHolderProjectName/issues/27) Gain Access to Administrator Privilege Page
-* [<US 02.05.01>](https://github.com/CMPUT301W24T05/PlaceHolderProjectName/issues/19) Automatically Generate Profile Picture
 * [<US 02.02.03>](https://github.com/CMPUT301W24T05/PlaceHolderProjectName/issues/16) Update Profile information
 * [<US 02.02.02>](https://github.com/CMPUT301W24T05/PlaceHolderProjectName/issues/15) Remove Profile Picture
 * [<US 02.02.01>](https://github.com/CMPUT301W24T05/PlaceHolderProjectName/issues/14) Upload Profile Picture
-
-### Admin
-* [<US 04.01.01>](https://github.com/CMPUT301W24T05/PlaceHolderProjectName/issues/11) As an administrator, I want to be able to browse events.
-* [<US 04.02.01>](https://github.com/CMPUT301W24T05/PlaceHolderProjectName/issues/12) As an administrator, I want to be able to browse profiles.
-* [<US 04.03.01>](https://github.com/CMPUT301W24T05/PlaceHolderProjectName/issues/13) As an administrator, I want to be able to browse images.
-
 
 ### Organizer
 * [<US 01.01.01>](https://github.com/CMPUT301W24T05/PlaceHolderProjectName/issues/28) Fill in event details form
@@ -33,6 +26,5 @@ Issues that are necessary to complete in order to implement the user stories bel
 * [<US 01.03.01>](https://github.com/CMPUT301W24T05/PlaceHolderProjectName/issues/35) Be able to edit event poster
 
 ### Attendee
-* [<US 02.04.01>](https://github.com/CMPUT301W24T05/PlaceHolderProjectName/issues/5) View Event details and Announcements
 * [<US 02.01.01>](https://github.com/CMPUT301W24T05/PlaceHolderProjectName/issues/4) Scan QR code to Check into Event
 * [<US 02.01.02>](https://github.com/CMPUT301W24T05/PlaceHolderProjectName/issues/48) Scan QR Code and View Event Info
