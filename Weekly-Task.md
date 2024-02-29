@@ -11,6 +11,7 @@
 
 ## Week of Feb 26th
 Things we discussed during the Feb 27th, 28th meeting
+
 Admin Stuff:
 1. Everyone corrects the story stories number for their specific role on the issues page to match the requirement on Eclass.
 2. If your issues appear on the halfway checkpoint wiki page, update that as well.
