@@ -20,7 +20,7 @@ Issues that are necessary to complete in order to implement the user stories bel
 
 ### Organizer
 * [<US 01.01.01>](https://github.com/CMPUT301W24T05/PlaceHolderProjectName/issues/28) Fill in event details form
-* [<US 01.01.02>](https://github.com/CMPUT301W24T05/PlaceHolderProjectName/issues/29) Upload event poster
+* [<US 01.01.02>](https://github.com/CMPUT301W24T05/PlaceHolderProjectName/issues/29) Upload event poster ✔️
 * [<US 01.02.02>](https://github.com/CMPUT301W24T05/PlaceHolderProjectName/issues/33) As an organizer I want to generate a QR code for attendee
 * [<US 01.02.03>](https://github.com/CMPUT301W24T05/PlaceHolderProjectName/issues/34) Be able to generate a unique QR code that links to the event information
 
