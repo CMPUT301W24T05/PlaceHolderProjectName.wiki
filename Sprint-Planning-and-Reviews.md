@@ -17,12 +17,13 @@ _Reading week, no team meeting with Hareeme._
 
 _Notes from February 28th team meeting_
 
-**Project part 1 feedback:**
-1. Everyone corrects the story stories number for their specific role on the issues page to match the requirement on eClass.
-2. If your issues appear on the halfway checkpoint wiki page, update that as well.
-3. For your role, update the reference number in Figma (storyboard and Mockup) and add labels to the arrows of your part.
+**Project part 1 feedback**
+* Everyone corrects the user story number for their specific role on the issues page to match the numbering of user stories as per eClass.
+* If your issues appear on the halfway checkpoint wiki page, update that as well.
+* For your role, update the reference number in Figma (storyboard and Mockup) and add labels to the arrows of your part.
+* Add acceptance criteria for all the issues in our GitHub repo.
 
-**Coding:**
+**For project part 3 code base deliverable**
 * Merge your branch to the Main branch when you think your part is okay. Whenever you finish a function or method, you can merge it into your own branch repo. 
 * Add comments as per the project part 3 description on eClass
 * Run tests (I guess we can write some unit tests for important methods) and later we can do UI testing when everyone sort of finishes their parts.
@@ -31,7 +32,6 @@ _Notes from February 28th team meeting_
 * UML
 * Update CRC card
 * Finalize Figma (add the new requirement) and upload the pictures to GitHub.
-
 
 | Member  | Task   |
 |------------|------------|
@@ -45,6 +45,8 @@ _Notes from February 28th team meeting_
 ***
 
 ## Week of March 4th
+
+_Notes from March 6th team meeting_
 
 | Member  | Task   |
 |------------|------------|
