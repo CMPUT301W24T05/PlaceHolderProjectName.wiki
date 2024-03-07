@@ -4,7 +4,7 @@ Welcome to the PlaceHolderProjectName wiki!
 * Max Ritchie
 * Cameron Jubinville - jubinvillecameron
 * Anthony Mirza
-* Zongxin Liu
+* Zongxin Liu - Galvinn & J6249
 * Tolu Lajide
 * Johnson Trinh
 
