@@ -27,3 +27,7 @@ Issues that are necessary to complete in order to implement the user stories bel
 ### Attendee
 * [<US 02.01.01>](https://github.com/CMPUT301W24T05/PlaceHolderProjectName/issues/4) Scan QR code to Check into Event
 * [<US 02.01.02>](https://github.com/CMPUT301W24T05/PlaceHolderProjectName/issues/48) Scan QR Code and View Event Info
+
+### Misc
+* Javadocs
+* Testing
