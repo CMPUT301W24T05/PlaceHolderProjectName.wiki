@@ -26,5 +26,4 @@ Welcome to the PlaceHolderProjectName wiki!
 6. Item 6
 7. Item 7
 8. [Sprint Planning and Reviews](https://github.com/CMPUT301W24T05/PlaceHolderProjectName/wiki/Weekly-Task)
-9. Item 9
-10. Item 10
+
