@@ -13,7 +13,7 @@ Issues that are necessary to complete in order to implement the user stories bel
 * [<US 02.06.01>](https://github.com/CMPUT301W24T05/PlaceHolderProjectName/issues/20) No Login, No Username, No Password. ✔️
 
 ### Profile Page
-* [<US 04.07.01>](https://github.com/CMPUT301W24T05/PlaceHolderProjectName/issues/27) Gain Access to Administrator Privilege Page 
+* [<US 04.07.01>](https://github.com/CMPUT301W24T05/PlaceHolderProjectName/issues/27) Gain Access to Administrator Privilege Page ✔️
 * [<US 02.02.03>](https://github.com/CMPUT301W24T05/PlaceHolderProjectName/issues/16) Update Profile information ✔️
 * [<US 02.02.02>](https://github.com/CMPUT301W24T05/PlaceHolderProjectName/issues/15) Remove Profile Picture ✔️
 * [<US 02.02.01>](https://github.com/CMPUT301W24T05/PlaceHolderProjectName/issues/14) Upload Profile Picture ✔️
