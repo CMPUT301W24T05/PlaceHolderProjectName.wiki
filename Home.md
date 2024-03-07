@@ -14,5 +14,17 @@ Welcome to the PlaceHolderProjectName wiki!
 * [CRC-Cards](https://github.com/CMPUT301W24T05/PlaceHolderProjectName/wiki/CRC-Cards)
 * [App StoryBoard and Mockup](https://github.com/CMPUT301W24T05/PlaceHolderProjectName/wiki/App-Storyboard-and-Mockup)
 
+***
+
 ## Project Part 3 Deliverables
-* 
+
+1. Item 1
+2. Item 2
+3. Item 3
+4. Item 4
+5. Item 5
+6. Item 6
+7. Item 7
+8. [Sprint Planning and Reviews](https://github.com/CMPUT301W24T05/PlaceHolderProjectName/wiki/Weekly-Task)
+9. Item 9
+10. Item 10
