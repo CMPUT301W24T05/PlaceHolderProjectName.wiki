@@ -1,5 +1,7 @@
 ## Week of February 19th
 
+_Reading week, no team meeting with Hareeme._
+
 | Member  | Task   |
 |------------|------------|
 | Anthony Mirza | Worked on <US 02.01.01> Scan QR code to Check into Event. Chose CameraX and Firebase ML Kit libraries (as opposed to ZXing library) to use for scanning QR code. Began integrating libraries into app for scanning functionality. |
@@ -33,7 +35,7 @@ _Notes from February 28th team meeting_
 
 | Member  | Task   |
 |------------|------------|
-| Anthony Mirza | Continued to work on <US 02.01.01> Scan QR code to Check into Event. Was able to get the camara feed running but ran into an issue where the camera was not scanning for barcodes. 
+| Anthony Mirza | Continued to work on <US 02.01.01> Scan QR code to Check into Event. Was able to get the camara feed running but ran into an issue where the camera was not scanning for barcodes. Worked primarily on debugging the issue and looking for another potential library to use for the app's barcode scanning functionality.
 | Row 2, Col 1 | Row 2, Col 2 |
 | Row 3, Col 1 | Row 3, Col 2|
 | Row 4, Col 1 | Row 4, Col 2 |
