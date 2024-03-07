@@ -1,4 +1,4 @@
-## Stories to be released for Project Part 3 -- Half-Way Checkpoint 
+## Stories to be released for Project Part 3 Half-Way Checkpoint 
 
 [Link to MVP Project Milestone](https://github.com/CMPUT301W24T05/PlaceHolderProjectName/milestone/3)
 
