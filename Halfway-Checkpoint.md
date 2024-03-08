@@ -31,6 +31,6 @@ Issues that are necessary to complete in order to implement the user stories bel
 * [<US 02.01.02>](https://github.com/CMPUT301W24T05/PlaceHolderProjectName/issues/48) Scan QR Code and View Event Info ✔️
 
 ### Miscellaneous
-* Javadocs
+* Javadocs ✔️
 * Testing
 * Dependencies (write which libraries we're using)
