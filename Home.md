@@ -18,7 +18,7 @@ Welcome to the PlaceHolderProjectName wiki!
 
 ## Project Part 3 Deliverables
 
-1. Item 1
+1. [Code Base of Prototype](https://github.com/CMPUT301W24T05/PlaceHolderProjectName)
 2. [UML class diagram](https://github.com/CMPUT301W24T05/PlaceHolderProjectName/wiki/UML-class-diagram)
 3. [Sprint Planning and Reviews](https://github.com/CMPUT301W24T05/PlaceHolderProjectName/wiki/Weekly-Task)
 
