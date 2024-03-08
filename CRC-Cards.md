@@ -1,6 +1,14 @@
 Activities
 =============
 
+### LoadingScreenActivity
+| Responsibility | Collaborator|
+|----------|----------|
+| Displayed during the startup of the application | PlaceholderApp |
+| Determines whether a user profile exists for the current device | Events |
+| Directs to the home page if profile exists||
+| Prompts user to create a new profile if they don't already have one ||
+
 ### MainActivity
 | Responsibilities                                       | Collaborators |
 |--------------------------------------------------------|---------------|
@@ -45,22 +53,73 @@ Activities
 |Edit user profile info|Profile|
 |Lets Admins access Admin tab||
 
+### EnterEventDetailsActivity 
+| Responsibility | Collaborator|
+|----------|----------|
+| Facilitates entering event details for a new event| PlaceholderApp |
+| Adds new event to database | Event |
+
+### EventSignUpActivity 
+| Responsibility | Collaborator|
+|----------|----------|
+| Facilitates signing up for an event| PlaceholderApp |
+| Displays event details | Event |
+|| Profile |
+
+### GenerateInfoCheckinActivity 
+| Responsibility | Collaborator|
+|----------|----------|
+| Generates new qr codes for the event | QR Code |
+| Allows the user to import an existing qr code| Event |
+| Exports the qr codes to users device| PlaceHolderApp |
+
+### UploadPosterActivity 
+| Responsibility | Collaborator|
+|----------|----------|
+| Allows user to upload a poster for their event they have selected from their device| Event |
+|| PlaceHolderApp |
+
+### ViewEventDetailsActivity
+| Responsibility | Collaborator|
+|----------|----------|
+| Allows the users to view the event details after scanning the qr code | Event |
+|| PlaceholderApp |
+
+### ViewQRCodesActivity 
+| Responsibility | Collaborator|
+|----------|----------|
+| Allows the organizer to view their event's qr codes| Event |
+| Allows the organizer to share their event's qr codes| Placeholder App |
+
 
 Functionality Classes
 ======================
 
 
+### PlaceholderApp
+| Responsibility | Collaborator|
+|----------|----------|
+| provide a centralized location for managing global application state | Profile |
+| initializes and holds references to various handlers and tables necessary for the app's operation | EventPosterImageHandler |
+|| ProfileImageHandler |
+|| ProfileTable |
+|| EventTable |
+|| DeviceIDManager |
+|| Event |
+
+
+
 ### Event
 | Responsibility | Collaborator|
 |----------|----------|
-| Represent Event | Organizer|
-| Contains event information| Attendee|
-| Contains event poster| Event poster |
-| Created by the organizer| QR code |
-| Attended by the attendee| |
-| Links to QR codes | |
-| Generate poster | |
+| Represent Event | QRCode|
+| Contains event information| Profile |
+| Contains event poster||
+| Manages event QR codes | |
+| Sets poster | |
 | This is the model class for EventTable | |
+| Checks in attendee into the event ||
+| Manages event attendees ||
 
 ### Image
 | Responsibilities                            | Collaborators  |
@@ -100,12 +159,18 @@ Functionality Classes
 ### UserNotification
 | Responsibility | Collaborator|
 |----------|----------|
-|Can be created by an organizer| Organizer|
-| Can be sent to the attendee| Attendee |
-| Can be sent to the organizer| Administrator |
+|Can be created by an organizer||
+| Can be sent to the attendee||
+| Can be sent to the organizer||
 | Can contain the announcement | Milestone |
 | Can contain milestone | Announcement |
 | Can contain any text | |
+
+
+### NotificationsFragment
+| Responsibility | Collaborator|
+|----------|----------|
+| Displays a list of all notifications for the user | User Notifications |
 
 ### System Startup
 | Responsibility | Collaborator|
@@ -116,8 +181,8 @@ Functionality Classes
 ### Milestone
 | Responsibility | Collaborator|
 |----------|----------|
-| Represent Milestone | Organizer |
-| Sent as a notification to the organizer | Notification|
+| Represent Milestone | UserNotification |
+| Sent as a notification to the organizer |  |
 
 
 ### Announcement
@@ -126,6 +191,15 @@ Functionality Classes
 | Created by the organizer| Notification |
 | Sends as a notification to the attendee| attendee|
 | | Organizer |
+
+### Profile
+| Responsibility | Collaborator|
+|----------|----------|
+|Keeps track of events that have been joined|UserNotification|
+|Holds and manages user profile info|Events|
+|Facilitates joining events||
+|Keeps track of events that have been organized||
+|Keeps track of and manages user notifications||
 
 QR Codes
 ======================
@@ -153,6 +227,7 @@ QR Codes
 | Directs to event info page or sign up page when info QR code is scanned | QRCodeType |
 
 ### QRCodeType
+| Responsibility | Collaborator |
 |----------|----------|
 | Represents the type of qr code being used ||
 
@@ -205,43 +280,42 @@ Databases
 |ProfileTable and EventTable point towards the image hashes||
 
 
-
-Profile
+UI
 =========
 
-### Profile
+### DashboardFragment
 | Responsibility | Collaborator|
 |----------|----------|
-|Keeps track of events that have been joined|UserNotification|
-|Holds and manages user profile info|Events|
-|Facilitates joining events||
-|Keeps track of events that have been organized||
-|Keeps track of and manages user notifications||
+| Represents Navigation Dashboard ||
 
-
-### PlaceholderApp
+### DashboardViewModel
 | Responsibility | Collaborator|
 |----------|----------|
-| provide a centralized location for managing global application state | Profile |
-| initializes and holds references to various handlers and tables necessary for the app's operation | EventPosterImageHandler |
-|| ProfileImageHandler |
-|| ProfileTable |
-|| EventTable |
-|| DeviceIDManager |
-|| Event |
+| Represents Navigation Dashboard ViewModel | DashboardFragment |
 
-### LoadingScreenActivity
+### HomeFragment
 | Responsibility | Collaborator|
 |----------|----------|
-| Displayed during the startup of the application | PlaceholderApp |
-| Determines whether a user profile exists for the current device | Events |
-| Directs to the home page if profile exists||
-| Prompts user to create a new profile if they don't already have one ||
+| Represents the Home Page of the user ||
 
-### NotificationsFragment
+### HomeViewModel
 | Responsibility | Collaborator|
 |----------|----------|
-| Displays a list of all notifications for the user | User Notifications |
+| Displays the HomeFragment | HomeFragment |
+
+### NotificationaFragment
+| Responsibility | Collaborator|
+|----------|----------|
+| Represents the Notifications Page of the user | User Notifications |
+
+### NotificationsViewModel
+| Responsibility | Collaborator|
+|----------|----------|
+| Displays the NotificationsFragment |NotificationaFragment |
+
+
+
+
 
 
 
