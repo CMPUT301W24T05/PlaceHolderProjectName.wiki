@@ -47,3 +47,14 @@
 <img width="400" alt="Screenshot 2024-03-08 at 02 02 41" src="https://github.com/CMPUT301W24T05/PlaceHolderProjectName/assets/117534018/cece5816-9408-41f5-9b47-7aade0bf6fbc">
 
 <img width="400" alt="Screenshot 2024-03-08 at 02 02 58" src="https://github.com/CMPUT301W24T05/PlaceHolderProjectName/assets/117534018/5800505b-ed1b-4a7c-91ea-594da10135f4">
+
+<img width="400" alt="Screenshot 2024-03-08 at 02 03 34" src="https://github.com/CMPUT301W24T05/PlaceHolderProjectName/assets/117534018/40b34f16-5031-47d4-a193-eb832a5d5ef4">
+
+<img width="600" alt="Screenshot 2024-03-08 at 02 03 55" src="https://github.com/CMPUT301W24T05/PlaceHolderProjectName/assets/117534018/01b1036c-f627-428a-b389-407f9b62463d">
+
+<img width="600" alt="Screenshot 2024-03-08 at 02 04 08" src="https://github.com/CMPUT301W24T05/PlaceHolderProjectName/assets/117534018/9ae0a08b-6358-4f6a-9d11-aefa70424257">
+
+<img width="600" alt="Screenshot 2024-03-08 at 02 04 24" src="https://github.com/CMPUT301W24T05/PlaceHolderProjectName/assets/117534018/a6c0be61-c433-479a-9f8a-9699d9ae3175">
+
+<img width="600" alt="Screenshot 2024-03-08 at 02 04 40" src="https://github.com/CMPUT301W24T05/PlaceHolderProjectName/assets/117534018/20423c8a-099f-460b-899b-1f254407f66a">
+
