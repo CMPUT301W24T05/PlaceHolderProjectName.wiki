@@ -1,12 +1,14 @@
 Activities
 =============
 
-### HomeActivity
+### MainActivity
 | Responsibilities                                       | Collaborators |
 |--------------------------------------------------------|---------------|
 | Displays the users’ homepage                           | ProfileTable  |
 | Points them to pages that create, view or join an event | EventTable   |
-| Points them to notification page                        | NotifActivity| 
+| Points them to notification page                        | NotifActivity|
+| Points them to edit profile page | PlaceholderApp |
+| Represents the main UI of the app |----------|
 
 ### EventActivity
 | Responsibility | Collaborator|
@@ -15,7 +17,7 @@ Activities
 |Points them to fragments that edit the event|EventTable|
 |View milestones|Milestone|
 
-### Admin Activity
+### AdminHomeActivity
 | Responsibility | Collaborator|
 |----------|----------|
 |Display button to browse events|Administrator|
@@ -24,6 +26,13 @@ Activities
 |Displays button to delete events|Profile|
 |Displays button to delete images|ProfileTable|
 |Points to its corresponding pages|Event / EventTable|
+
+### InitialSetupActivity
+| Responsibility | Collaborator|
+|----------|----------|
+| Creates a user profile with the provided name as part of the application's onboarding process | DeviceIDManager |
+| Associates profile with the device's unique ID | PlaceholderApp |
+
 
 ### OrganizerActivity
 | Responsibility | Collaborator|
@@ -102,6 +111,11 @@ Functionality Classes
 | Generate poster | |
 | This is the model class for EventTable | |
 
+### event_info_view_and_signup
+| Responsibility | Collaborator|
+|----------|----------|
+| Present detailed information about an event | Event |
+| Provide an interface for user signup |----------|
 
 ### Image
 | Responsibilities                            | Collaborators  |
@@ -124,6 +138,16 @@ Functionality Classes
 | Responsibility | Collaborator|
 |----------|----------|
 | Extends BaseImageHandler specifically for profile images | BaseImageHandler |
+
+### DeviceIdManager
+| Responsibility | Collaborator|
+|----------|----------|
+| Manages the unique device Id |----------|
+
+### DocumentSerializable
+| Responsibility | Collaborator|
+|----------|----------|
+| Converts objects to and from firebase documents |----------|
 
 
 
@@ -255,8 +279,23 @@ Profile
 |----------|----------|
 | provide a centralized location for managing global application state | Profile |
 | initializes and holds references to various handlers and tables necessary for the app's operation | EventPosterImageHandler |
+|----------| ProfileImageHandler |
+|----------| ProfileTable |
+|----------| EventTable |
+|----------| DeviceIDManager |
+|----------| Event |
+
+### LoadingScreenActivity
+| Responsibility | Collaborator|
 |----------|----------|
-|----------|----------|
+| Displayed during the startup of the application | PlaceholderApp |
+| Determines whether a user profile exists for the current device | Events |
+| Directs to the home page if profile exists|----------|
+| Prompts user to create a new profile if they don't already have one |----------|
+
+
+
+
 
 
 
