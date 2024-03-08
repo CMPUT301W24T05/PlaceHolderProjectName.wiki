@@ -13,6 +13,11 @@
 # Administrator
 <img width="800" alt="Screenshot 2024-03-08 at 01 43 18" src="https://github.com/CMPUT301W24T05/PlaceHolderProjectName/assets/117534018/c60fd5c0-9e49-40bc-b690-2df9400c8f6e">
 
+# Attendee
+<img width="1000" alt="Screenshot 2024-03-08 at 01 44 58" src="https://github.com/CMPUT301W24T05/PlaceHolderProjectName/assets/117534018/843c1d5d-9163-4d12-86d5-ddba76301db3">
+
+
+
 ### Mockup
 [Link to Mockup Image](https://github.com/CMPUT301W24T05/PlaceHolderProjectName/blob/main/doc/App_Mockup.png)
 
