@@ -26,6 +26,5 @@
 
 
 ### Mockup
-[Link to Mockup Image](https://github.com/CMPUT301W24T05/PlaceHolderProjectName/blob/main/doc/App_Mockup.png)
+<img width="400" alt="Screenshot 2024-03-08 at 02 00 06" src="https://github.com/CMPUT301W24T05/PlaceHolderProjectName/assets/117534018/b6239936-dd09-45ca-87cc-aabc5e2c3e67">
 
-![Mockup for App](https://github.com/CMPUT301W24T05/PlaceHolderProjectName/blob/main/doc/App_Mockup.png)
