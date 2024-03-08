@@ -13,6 +13,7 @@ Welcome to the PlaceHolderProjectName wiki!
 * [Halfway-checkpoint](https://github.com/CMPUT301W24T05/PlaceHolderProjectName/wiki/Halfway-checkpoint)
 * [CRC-Cards](https://github.com/CMPUT301W24T05/PlaceHolderProjectName/wiki/CRC-Cards)
 * [App StoryBoard and Mockup](https://github.com/CMPUT301W24T05/PlaceHolderProjectName/wiki/App-Storyboard-and-Mockup)
+* [External Libraries Used](https://github.com/CMPUT301W24T05/PlaceHolderProjectName/wiki/External-Libraries-Used)
 
 ***
 
