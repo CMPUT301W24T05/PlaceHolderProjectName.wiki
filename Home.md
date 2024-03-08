@@ -21,4 +21,4 @@ Welcome to the PlaceHolderProjectName wiki!
 1. [Code Base of Prototype](https://github.com/CMPUT301W24T05/PlaceHolderProjectName)
 2. [UML class diagram](https://github.com/CMPUT301W24T05/PlaceHolderProjectName/wiki/UML-class-diagram)
 3. [Sprint Planning and Reviews](https://github.com/CMPUT301W24T05/PlaceHolderProjectName/wiki/Weekly-Task)
-4. [Javadoc](https://github.com/CMPUT301W24T05/PlaceHolderProjectName/tree/main/javadocs)
+4. [Javadoc](https://htmlpreview.github.io/?https://github.com/CMPUT301W24T05/PlaceHolderProjectName/blob/main/javadocs/index.html)
