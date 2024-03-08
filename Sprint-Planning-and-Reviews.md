@@ -9,7 +9,7 @@ _Reading week, no team meeting with Hareeme._
 | Johnson Trinh | Working on homescreen UI/implementation of the buttons to notification, create events, join events, and profile. Also working on notification page. Updated the figma (storyboard and Mockup) and stories in issues to match the number for admin|
 | Zongxin Liu | Worked on <US 04.07.01> and create Profile Creation page. Used ImagePicker Library from GitHub to allow users to upload profile pictures from their phone gallery or camera. Created the main page for the Administrator. Began to display the default picture and upload the new picture to database |
 | Tolu Lajide | Worked on US 01.02.03 and created the QR code and QR manager class to generate QR codes that create QRcodes that are encoded with the event id of the event to which it refers. Used ZXing libraries to implement this |
-| Row 6, Col 1 | Row 6, Col 2 |
+| Max Ritchie | Worked on creating the classes (Profile and ProfileTable) around interacting with the Profile table in the Firebase db. created a method to generate and store a unique device identifier in the local storage which we'll use to identify the user.  |
 
 ***
 
@@ -37,7 +37,7 @@ _Notes from February 28th team meeting_
 |------------|------------|
 | Anthony Mirza | Continued to work on <US 02.01.01> Scan QR code to Check into Event. Was able to get the camara feed running but ran into an issue where the camera was not scanning for barcodes. Worked primarily on debugging the issue and looking for another potential library to use for the app's barcode scanning functionality.
 | Tolu Lajide | Completed the QRCodeManager. Connected the view event info method to the event info fragment so <US 01.07.01> is complete. Included the Java Docs. <US 01.01.01.b>  is completed. Created the view/share qr codes page and the generate qr codes page|
-| Row 3, Col 1 | Row 3, Col 2|
+| Max Ritchie | Completed profileTable, created a general app service in which we centralize all of the data throughout the activities within the app. Created a loadingScreenActivity as the first screen which initializes the database connectors and profile for later use throughout the app. Created a InitalSetupActivity to prompt the user for their name if their device does not match a profile in the database, after entering their name, it creates a profile object in the database and initializes the app.|
 | Row 4, Col 1 | Row 4, Col 2 |
 | Row 5, Col 1 | Row 5, Col 2 |
 | Row 6, Col 1 | Row 6, Col 2 |
@@ -50,7 +50,7 @@ _Notes from March 6th team meeting_
 
 | Member  | Task   |
 |------------|------------|
-| Row 1, Col 1 | Row 1, Col 2 |
+| Max Ritchie | Refactored ImageTable to EventPosterImageHandler and ProfilePictureHandler with a BaseImageHandler class between them. I extracted the database handling code from Event and put it in EventTable. Refactored EventTable and ProfileTable to share a generic Table class with a generic callback interface to handle asynchronous database transactions. I then refactored Event and Profile to have a shared DocumentSerializable class to help with generic handling and serialization to upload and download to and from the database. I created tests for ProfileTable and ImageTable. I created javadocs comments for the entirety of the database package. I updated the usage of the tables to properly handle asynchronous operations while being thread-safe. |
 | Row 2, Col 1 | Row 2, Col 2 |
 | Row 3, Col 1 | Row 3, Col 2|
 | Row 4, Col 1 | Row 4, Col 2 |
