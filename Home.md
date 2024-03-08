@@ -6,7 +6,7 @@ Welcome to the PlaceHolderProjectName wiki!
 * Anthony Mirza              (Anthony-Mirza)          amirza2
 * Zongxin Liu                (Galvinn & J6249)        zongxin
 * Johnson                    (AfkShadow)              jttrinh
-*Tolu Lajide                 (toluLajide)             tlajide
+* Tolu Lajide                 (toluLajide)             tlajide
 
 
 ## Project Part 2 Deliverables
