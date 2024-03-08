@@ -40,7 +40,7 @@ _Notes from February 28th team meeting_
 | Tolu Lajide | Continued to work on my assigned tasks. Started testing the QRCode class. |
 | Max Ritchie | Completed profileTable, created a general app service in which we centralize all of the data throughout the activities within the app. Created a loadingScreenActivity as the first screen which initializes the database connectors and profile for later use throughout the app. Created a InitalSetupActivity to prompt the user for their name if their device does not match a profile in the database, after entering their name, it creates a profile object in the database and initializes the app.|
 | Zongxin Liu | Completed the profile editing page and functionalities. I successfully displayed the default picture and upload the new picture to the database. Finished the fragment which shows the event details and a button to sign up. After scanning the QR code, this fragment will be created and popped up.|
-| Row 5, Col 1 | Row 5, Col 2 |
+| Cameron Jubinville | Worked on Creating the event creation page and hooking up events to the database |
 | Row 6, Col 1 | Row 6, Col 2 |
 
 ***
