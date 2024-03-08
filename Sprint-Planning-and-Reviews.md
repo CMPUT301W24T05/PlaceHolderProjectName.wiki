@@ -36,7 +36,7 @@ _Notes from February 28th team meeting_
 | Member  | Task   |
 |------------|------------|
 | Anthony Mirza | Continued to work on <US 02.01.01> Scan QR code to Check into Event. Was able to get the camara feed running but ran into an issue where the camera was not scanning for barcodes. Worked primarily on debugging the issue and looking for another potential library to use for the app's barcode scanning functionality.
-| Row 2, Col 1 | Row 2, Col 2 |
+| Tolu Lajide | Completed the QRCodeManager. Connected the view event info method to the event info fragment so <US 01.07.01> is complete. Included the Java Docs. <US 01.01.01.b>  is completed. Created the view/share qr codes page and the generate qr codes page|
 | Row 3, Col 1 | Row 3, Col 2|
 | Row 4, Col 1 | Row 4, Col 2 |
 | Row 5, Col 1 | Row 5, Col 2 |
