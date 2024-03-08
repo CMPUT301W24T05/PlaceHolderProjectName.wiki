@@ -111,7 +111,7 @@ Functionality Classes
 | This is the model class for ImageTable                           | ImageTable     |
 
 
-### Notification
+### UserNotification
 | Responsibility | Collaborator|
 |----------|----------|
 |Can be created by an organizer| Organizer|
@@ -198,3 +198,26 @@ Databases
 |----------|----------|
 |Pictures are stored with a generated hashcode as ID|DatabaseManager|
 |ProfileTable and EventTable point towards the image hashes||
+
+
+
+Profile
+=========
+
+### Profile
+| Responsibility | Collaborator|
+|----------|----------|
+|Keeps track of events that have been joined|UserNotification|
+|Holds and manages user profile info|Events|
+|Facilitates joining events|----------|
+|Keeps track of events that have been organized|----------|
+|Keeps track of and manages user notifications|----------|
+
+### ProfileEditActivity
+| Responsibility | Collaborator|
+|----------|----------|
+|Edit user profile info|Profile|
+|Lets Admins access Admin tab|----------|
+
+
+
