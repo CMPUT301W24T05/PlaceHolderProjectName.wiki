@@ -28,3 +28,22 @@
 ### Mockup
 <img width="400" alt="Screenshot 2024-03-08 at 02 00 06" src="https://github.com/CMPUT301W24T05/PlaceHolderProjectName/assets/117534018/b6239936-dd09-45ca-87cc-aabc5e2c3e67">
 
+<img width="400" alt="Screenshot 2024-03-08 at 02 00 34" src="https://github.com/CMPUT301W24T05/PlaceHolderProjectName/assets/117534018/0c8befb7-ed16-4a71-ac14-32b406a9a117">
+
+<img width="400" alt="Screenshot 2024-03-08 at 02 00 43" src="https://github.com/CMPUT301W24T05/PlaceHolderProjectName/assets/117534018/32b13c51-f48d-4433-81f3-44bb67584bb8">
+
+<img width="600" alt="Screenshot 2024-03-08 at 02 01 12" src="https://github.com/CMPUT301W24T05/PlaceHolderProjectName/assets/117534018/e2e78103-17fb-43c6-8661-18325f84670a">
+
+<img width="600" alt="Screenshot 2024-03-08 at 02 01 28" src="https://github.com/CMPUT301W24T05/PlaceHolderProjectName/assets/117534018/aa377bcf-3bda-4582-92db-24d031b64d26">
+
+<img width="200" alt="Screenshot 2024-03-08 at 02 01 39" src="https://github.com/CMPUT301W24T05/PlaceHolderProjectName/assets/117534018/d1b8671a-97a5-442f-ba6f-88e2c78f74ba">
+
+<img width="400" alt="Screenshot 2024-03-08 at 02 01 55" src="https://github.com/CMPUT301W24T05/PlaceHolderProjectName/assets/117534018/9220eb99-222a-404c-8b71-2307665bb8bd">
+
+<img width="400" alt="Screenshot 2024-03-08 at 02 02 14" src="https://github.com/CMPUT301W24T05/PlaceHolderProjectName/assets/117534018/a130dd5d-148f-4a2d-b31f-29374d5c14e7">
+
+<img width="200" alt="Screenshot 2024-03-08 at 02 02 26" src="https://github.com/CMPUT301W24T05/PlaceHolderProjectName/assets/117534018/f9255242-e2d9-4430-9974-e408cb5f3891">
+
+<img width="400" alt="Screenshot 2024-03-08 at 02 02 41" src="https://github.com/CMPUT301W24T05/PlaceHolderProjectName/assets/117534018/cece5816-9408-41f5-9b47-7aade0bf6fbc">
+
+<img width="400" alt="Screenshot 2024-03-08 at 02 02 58" src="https://github.com/CMPUT301W24T05/PlaceHolderProjectName/assets/117534018/5800505b-ed1b-4a7c-91ea-594da10135f4">
