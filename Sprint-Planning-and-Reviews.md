@@ -32,6 +32,7 @@ _Notes from February 28th team meeting_
 * UML
 * Update CRC card
 * Finalize Figma (add the new requirement) and upload the pictures to GitHub.
+* Finalize app prototype to demo.
 
 | Member  | Task   |
 |------------|------------|
@@ -47,6 +48,20 @@ _Notes from February 28th team meeting_
 ## Week of March 4th
 
 _Notes from March 6th team meeting_
+
+**For our next team meeting (March 13th)**
+* Must demo our prototype to Hareeme. All group memebers must be there!
+
+**For Project Part 3 due date**
+
+* Deadline is 4 pm on Friday. Cannot make significant changes in the GitHub repo after this time.
+* Minor changes to project after 4 pm is fine.
+* Need to have the documentation for the part we finished.
+* Have someone enter real data into app. 
+* Do testing for prototype.
+* UML diagram deliverable needs to be completed.
+* Need to write Javadoc for the project as well as provide comments throughout code base.
+* How will our group determine that we've achieved half-way checkpoint? Use hour estimates as well as the ratio of issues closed to total issues!
 
 | Member  | Task   |
 |------------|------------|
