@@ -13,7 +13,6 @@ Welcome to the PlaceHolderProjectName wiki!
 * [Halfway-checkpoint](https://github.com/CMPUT301W24T05/PlaceHolderProjectName/wiki/Halfway-checkpoint)
 * [CRC-Cards](https://github.com/CMPUT301W24T05/PlaceHolderProjectName/wiki/CRC-Cards)
 * [App StoryBoard and Mockup](https://github.com/CMPUT301W24T05/PlaceHolderProjectName/wiki/App-Storyboard-and-Mockup)
-* [External Libraries Used](https://github.com/CMPUT301W24T05/PlaceHolderProjectName/wiki/External-Libraries-Used)
 
 ***
 
@@ -23,3 +22,4 @@ Welcome to the PlaceHolderProjectName wiki!
 2. [UML class diagram](https://github.com/CMPUT301W24T05/PlaceHolderProjectName/wiki/UML-class-diagram)
 3. [Sprint Planning and Reviews](https://github.com/CMPUT301W24T05/PlaceHolderProjectName/wiki/Sprint-Planning-and-Reviews)
 4. [Javadoc](https://htmlpreview.github.io/?https://github.com/CMPUT301W24T05/PlaceHolderProjectName/blob/main/javadocs/index.html)
+5. [External Libraries Used](https://github.com/CMPUT301W24T05/PlaceHolderProjectName/wiki/External-Libraries-Used)
