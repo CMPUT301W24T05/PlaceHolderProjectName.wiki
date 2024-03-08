@@ -51,7 +51,7 @@ _Notes from March 6th team meeting_
 | Member  | Task   |
 |------------|------------|
 | Max Ritchie | Refactored ImageTable to EventPosterImageHandler and ProfilePictureHandler with a BaseImageHandler class between them. I extracted the database handling code from Event and put it in EventTable. Refactored EventTable and ProfileTable to share a generic Table class with a generic callback interface to handle asynchronous database transactions. I then refactored Event and Profile to have a shared DocumentSerializable class to help with generic handling and serialization to upload and download to and from the database. I created tests for ProfileTable and ImageTable. I created javadocs comments for the entirety of the database package. I updated the usage of the tables to properly handle asynchronous operations while being thread-safe. |
-| Row 2, Col 1 | Row 2, Col 2 |
+| Zongxin Liu | Updated Storyboard and Mockup, added new requirements to the GitHub issue page.|
 | Row 3, Col 1 | Row 3, Col 2|
 | Row 4, Col 1 | Row 4, Col 2 |
 | Row 5, Col 1 | Row 5, Col 2 |
