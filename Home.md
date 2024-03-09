@@ -5,7 +5,7 @@ Welcome to the PlaceHolderProjectName wiki!
 * Cameron Jubinville         (jubinvillecameron)      cdjubinv
 * Anthony Mirza              (Anthony-Mirza)          amirza2
 * Zongxin Liu                (Galvinn & J6249)        zongxin
-* Johnson                    (AfkShadow)              jttrinh
+* Johnson Trinh               (AfkShadow)              jttrinh
 * Tolu Lajide                 (toluLajide)             tlajide
 
 
