@@ -42,7 +42,7 @@ _Notes from February 28th team meeting_
 | Zongxin Liu | Completed the profile editing page and functionalities. I successfully displayed the default picture and upload the new picture to the database. Finished the fragment which shows the event details and a button to sign up. After scanning the QR code, this fragment will be created and popped up.|
 | Cameron Jubinville | Worked on Creating the event creation page and hooking up events to the database |
 | Johnson Trinh | Working on homescreen UI/implementation of the buttons to notification, create events, join events, and profile. Also working on notification page.|
-| Row 6, Col 1 | Row 6, Col 2 |
+
 
 ***
 
@@ -72,4 +72,4 @@ _Notes from March 6th team meeting_
 | Tolu Lajide | Completed the QRCodeManager. Connected the view event info method to the event info fragment so <US 01.07.01> is complete. Included the Java Docs. <US 01.01.01.b>  is completed. Created the view/share qr codes page and the generate qr codes page. Updated all the crc cards and included new ones for all the new classes.  |
 | Cameron Jubinville | Helped create basic functionality for Image Database and Firebase Integration, added the EnterEventActivities activity which allows a user to enter in information of their activity (featuring a date/time picker), created an upload poster activity allowing a user to upload straight to firebase, created a generate qr code activity which allows a user to save and generate qr codes. Changed main app data storage to allow use of cached events/images when creating things. Also allowed the app to store the user's joined/hosted events for quicker loading. Added a function which allows a user to grab from Image Database and easily put into an Image View. Refactored/tested QRCode, QRCode Manager to be easily read with Enums. Debug/minorily rewrote the QRCode Scanner Activity allowing the qr codes to be properly scanned and linked. Added the ViewEventDetails and EventSignUp Activities which allow users to get info on an event and check in. Wrote javadoc documentation for Event,Profile,MainActivity etc. Redid mainActivity xml to fit properly in the phone's screen. |
 | Johnson Trinh | Implemented homescreen UI/implementation of the buttons to notification, create events, join events, and profile for both with and without BottomScreenView. Updated the figma (storyboard and Mockup) and stories in issues to match the number for admin|
-| Row 6, Col 1 | Row 6, Col 2 |
+
