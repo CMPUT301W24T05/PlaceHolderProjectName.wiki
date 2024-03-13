@@ -32,5 +32,5 @@ Issues that are necessary to complete in order to implement the user stories bel
 
 ### Miscellaneous
 * Javadocs ✔️
-* Testing
-* Dependencies (write which libraries we're using)
+* Testing ✔️
+* Dependencies (write which libraries we're using)✔️
