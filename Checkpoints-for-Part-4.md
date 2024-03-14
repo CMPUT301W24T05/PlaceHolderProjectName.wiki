@@ -11,7 +11,9 @@ Start finishing big functionality
 | jubinvillecameron  | [#55](https://github.com/CMPUT301W24T05/PlaceHolderProjectName/issues/55) [#112](https://github.com/CMPUT301W24T05/PlaceHolderProjectName/issues/112) [#38](https://github.com/CMPUT301W24T05/PlaceHolderProjectName/issues/38) [#22](https://github.com/CMPUT301W24T05/PlaceHolderProjectName/issues/22)  | 18hrs  | Incomplete |
 | Anthony-Mirza  | [#115](https://github.com/orgs/CMPUT301W24T05/projects/1/views/5?pane=issue&itemId=56389370) [#41](https://github.com/orgs/CMPUT301W24T05/projects/1/views/5?pane=issue&itemId=53402984) | 18hrs   | Incomplete |
 | Galvinn & J6249  |   |   | |
-| AfkShadow  |   |   | |
+| AfkShadow  | [#120] https://github.com/CMPUT301W24T05/PlaceHolderProjectName/issues/120
+[#105] https://github.com/CMPUT301W24T05/PlaceHolderProjectName/issues/105
+[#104] https://github.com/CMPUT301W24T05/PlaceHolderProjectName/issues/104  |  20+ hrs | Incomplete|
 | toluLajide  |   |   | |
 
 ## March 27
