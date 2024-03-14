@@ -8,7 +8,7 @@ Start finishing big functionality
 | GitHub Name |  Issues | Estimated Time | Status |
 | --- | --- | --- | --- |
 | maximum-maxness  |   |   | |
-| jubinvillecameron  | #55 #112 #38 #22  | 18hrs  | |
+| jubinvillecameron  | #55 #112 #38 #22  | 18hrs  | Incomplete |
 | Anthony-Mirza  |   |   | |
 | Galvinn & J6249  |   |   | |
 | AfkShadow  |   |   | |
