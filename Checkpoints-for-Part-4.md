@@ -20,7 +20,7 @@ Start finishing big functionality
 | GitHub Name |  Issues | Estimated Time | Status |
 | --- | --- | --- | --- |
 | maximum-maxness  |   |   |
-| jubinvillecameron  |   |   |
+| jubinvillecameron  | [13](https://github.com/CMPUT301W24T05/PlaceHolderProjectName/issues/13) [12](https://github.com/CMPUT301W24T05/PlaceHolderProjectName/issues/12) [11](https://github.com/CMPUT301W24T05/PlaceHolderProjectName/issues/11) [10](https://github.com/CMPUT301W24T05/PlaceHolderProjectName/issues/10) [9](https://github.com/CMPUT301W24T05/PlaceHolderProjectName/issues/9) [8](https://github.com/CMPUT301W24T05/PlaceHolderProjectName/issues/8)  |   |
 | Anthony-Mirza  |   |   |
 | Galvinn & J6249  |   |   |
 | AfkShadow  |   |   |
