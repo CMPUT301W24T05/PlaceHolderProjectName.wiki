@@ -9,7 +9,7 @@ Start finishing big functionality
 | --- | --- | --- | --- |
 | maximum-maxness  |   |   | |
 | jubinvillecameron  | [#55](https://github.com/CMPUT301W24T05/PlaceHolderProjectName/issues/55) [#112](https://github.com/CMPUT301W24T05/PlaceHolderProjectName/issues/112) [#38](https://github.com/CMPUT301W24T05/PlaceHolderProjectName/issues/38) [#22](https://github.com/CMPUT301W24T05/PlaceHolderProjectName/issues/22)  | 18hrs  | Incomplete |
-| Anthony-Mirza  |   |   | |
+| Anthony-Mirza  | [#115](https://github.com/orgs/CMPUT301W24T05/projects/1/views/5?pane=issue&itemId=56389370) [#41](https://github.com/orgs/CMPUT301W24T05/projects/1/views/5?pane=issue&itemId=53402984) | 18hrs   | Incomplete |
 | Galvinn & J6249  |   |   | |
 | AfkShadow  |   |   | |
 | toluLajide  |   |   | |
