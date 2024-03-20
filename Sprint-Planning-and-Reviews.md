@@ -80,4 +80,12 @@ _Notes from March 13th team meeting_
 
 We finished the Demo
 Delegated the task for the next 3 weeks for project part 4
+| Member  | Task   |
+|------------|------------|
+| maximum-maxness  |   |
+| jubinvillecameron  |   |
+| Anthony-Mirza  |   |
+| Galvinn & J6249  | Created Successful_Checked_In_Activity.java with layout file: checked_in_page.xml. Asked for the user to allow the app to have access to the location. and successfully get the user's last known location.Implemented the checkbox functionality to either share this location or not. Wait for 3 seconds and automatically Direct the user after they do not allow permission to the event details page 	• Only when you allow permission, then when you choose to share location. Add a method in Event: Reach Maximum capacity, return false if Max is reached; Use this method to check if max capacity is reached, if it is reached, go back to home page directly. Changed the method check_in in Event class, pass in the longitude and latitude as well, changes the type of the attendees to HashMap<String,HashMap<String,Double>>|
+| AfkShadow  |   |
+| toluLajide  |   |
 
