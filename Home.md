@@ -19,12 +19,15 @@ Welcome to the PlaceHolderProjectName wiki!
 
 ## Project Part 3 Deliverables
 
-1. [Code Base of Prototype](https://github.com/CMPUT301W24T05/PlaceHolderProjectName)
-2. [UML class diagram](https://github.com/CMPUT301W24T05/PlaceHolderProjectName/wiki/UML-class-diagram)
-3. [Sprint Planning and Reviews](https://github.com/CMPUT301W24T05/PlaceHolderProjectName/wiki/Sprint-Planning-and-Reviews)
-4. [Javadoc](https://htmlpreview.github.io/?https://github.com/CMPUT301W24T05/PlaceHolderProjectName/blob/main/javadocs/index.html)
-5. [External Libraries Used](https://github.com/CMPUT301W24T05/PlaceHolderProjectName/wiki/External-Libraries-Used)
+* [Code Base of Prototype](https://github.com/CMPUT301W24T05/PlaceHolderProjectName)
+* [UML class diagram](https://github.com/CMPUT301W24T05/PlaceHolderProjectName/wiki/UML-class-diagram)
+* [Sprint Planning and Reviews](https://github.com/CMPUT301W24T05/PlaceHolderProjectName/wiki/Sprint-Planning-and-Reviews)
+* [Javadoc](https://htmlpreview.github.io/?https://github.com/CMPUT301W24T05/PlaceHolderProjectName/blob/main/javadocs/index.html)
+* [External Libraries Used](https://github.com/CMPUT301W24T05/PlaceHolderProjectName/wiki/External-Libraries-Used)
 
 ---
 
 ## Project Part 4 Deliverables
+
+* [Sprint Planning](https://github.com/CMPUT301W24T05/PlaceHolderProjectName/wiki/Checkpoints-for-Part-4)
+
