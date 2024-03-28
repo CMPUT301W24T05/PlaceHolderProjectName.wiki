@@ -24,7 +24,7 @@ Finish all main functionality for the app
 | jubinvillecameron  | [#13](https://github.com/CMPUT301W24T05/PlaceHolderProjectName/issues/13) [#12](https://github.com/CMPUT301W24T05/PlaceHolderProjectName/issues/12) [#11](https://github.com/CMPUT301W24T05/PlaceHolderProjectName/issues/11) [#10](https://github.com/CMPUT301W24T05/PlaceHolderProjectName/issues/10) [#9](https://github.com/CMPUT301W24T05/PlaceHolderProjectName/issues/9) [#8](https://github.com/CMPUT301W24T05/PlaceHolderProjectName/issues/8)  | 18h | |
 | Anthony-Mirza  | [#41](https://github.com/orgs/CMPUT301W24T05/projects/1/views/5?pane=issue&itemId=53402984) ✔️ [#98](https://github.com/orgs/CMPUT301W24T05/projects/1/views/1?pane=issue&itemId=55777040)| 16h |
 | Galvinn & J6249  |   |   |
-| AfkShadow  | [#103](https://github.com/CMPUT301W24T05/PlaceHolderProjectName/issues/103)  |  ✔️ |
+| AfkShadow  | [#103](https://github.com/CMPUT301W24T05/PlaceHolderProjectName/issues/103)  |    |  ✔️ |
 | toluLajide  |   |   |
 
 ## April 3
