@@ -29,6 +29,7 @@ Finish all main functionality for the app
 
 ## April 3
 ### Theme for the week
+Finish everything
 
 | GitHub Name |  Issues | Estimated Time | Status |
 | --- | --- | --- | --- |
