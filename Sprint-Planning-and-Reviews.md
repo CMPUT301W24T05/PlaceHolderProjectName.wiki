@@ -74,7 +74,7 @@ _Notes from March 6th team meeting_
 | Johnson Trinh | Implemented homescreen UI/implementation of the buttons to notification, create events, join events, and profile for both with and without BottomScreenView. Updated the figma (storyboard and Mockup) and stories in issues to match the number for admin, and assisted in updating to match halfway checkpoint. Update and track progression on project backlog|
 
 
-## Week of March 11th
+## Week of March 13th
 
 _Notes from March 13th team meeting_
 
@@ -89,3 +89,32 @@ Delegated the task for the next 3 weeks for project part 4
 | AfkShadow  |   |
 | toluLajide  |   |
 
+## Week of March 20th
+| Member  | Task   |
+|------------|------------|
+| maximum-maxness  |  |
+| jubinvillecameron  | |
+| Anthony-Mirza  | |
+| Galvinn & J6249  | Show a map using Open Stree View library with attendees who is willing to show their location when checking in. Finished issue: <US 01.08.01> As an organizer, I want to see on a map where users are checking in from. Also finished issue # 158: Get a list of Registered Users (Interested) in the Event Document |
+| AfkShadow  |   |
+| toluLajide  |   |
+
+## Week of March 27th
+| Member  | Task   |
+|------------|------------|
+| maximum-maxness  |  |
+| jubinvillecameron  | |
+| Anthony-Mirza  | |
+| Galvinn & J6249  | |
+| AfkShadow  |   |
+| toluLajide  |   |
+
+## Week of April 3rd
+| Member  | Task   |
+|------------|------------|
+| maximum-maxness  |  |
+| jubinvillecameron  | |
+| Anthony-Mirza  | |
+| Galvinn & J6249  | |
+| AfkShadow  |   |
+| toluLajide  |   |
