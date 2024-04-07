@@ -75,7 +75,7 @@ _Notes from March 6th team meeting_
 
 ---
 
-## Week of March 13th
+## Week of March 11th
 
 _Notes from March 13th team meeting_
 
@@ -92,7 +92,7 @@ Delegated the task for the next 3 weeks for project part 4
 
 ---
 
-## Week of March 20th
+## Week of March 18th
 | Member  | Task   |
 |------------|------------|
 | maximum-maxness  |  |
@@ -104,7 +104,7 @@ Delegated the task for the next 3 weeks for project part 4
 
 ---
 
-## Week of March 27th
+## Week of March 25th
 | Member  | Task   |
 |------------|------------|
 | maximum-maxness  |  |
@@ -116,7 +116,7 @@ Delegated the task for the next 3 weeks for project part 4
 
 ---
 
-## Week of April 3rd
+## Week of April 1st
 | Member  | Task   |
 |------------|------------|
 | maximum-maxness  |  |
