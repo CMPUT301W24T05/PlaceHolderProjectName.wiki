@@ -19,7 +19,7 @@ Welcome to the PlaceHolderProjectName wiki!
 
 ## Project Part 3 Deliverables
 
-* [Code Base of Prototype](https://github.com/CMPUT301W24T05/PlaceHolderProjectName)
+* [Code Base of Prototype](https://github.com/CMPUT301W24T05/PlaceHolderProjectName/tree/Part3Submission)
 * [UML class diagram](https://github.com/CMPUT301W24T05/PlaceHolderProjectName/wiki/UML-class-diagram)
 * [Sprint Planning and Reviews](https://github.com/CMPUT301W24T05/PlaceHolderProjectName/wiki/Sprint-Planning-and-Reviews)
 * [Javadoc](https://htmlpreview.github.io/?https://github.com/CMPUT301W24T05/PlaceHolderProjectName/blob/main/javadocs/index.html)
