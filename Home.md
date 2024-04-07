@@ -29,5 +29,6 @@ Welcome to the PlaceHolderProjectName wiki!
 
 ## Project Part 4 Deliverables
 
+* [Product Code Base](https://github.com/CMPUT301W24T05/PlaceHolderProjectName)
 * [Sprint Planning](https://github.com/CMPUT301W24T05/PlaceHolderProjectName/wiki/Checkpoints-for-Part-4)
 
