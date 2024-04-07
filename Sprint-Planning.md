@@ -73,6 +73,7 @@ _Notes from March 6th team meeting_
 | Cameron Jubinville | Helped create basic functionality for Image Database and Firebase Integration, added the EnterEventActivities activity which allows a user to enter in information of their activity (featuring a date/time picker), created an upload poster activity allowing a user to upload straight to firebase, created a generate qr code activity which allows a user to save and generate qr codes. Changed main app data storage to allow use of cached events/images when creating things. Also allowed the app to store the user's joined/hosted events for quicker loading. Added a function which allows a user to grab from Image Database and easily put into an Image View. Refactored/tested QRCode, QRCode Manager to be easily read with Enums. Debug/minorily rewrote the QRCode Scanner Activity allowing the qr codes to be properly scanned and linked. Added the ViewEventDetails and EventSignUp Activities which allow users to get info on an event and check in. Wrote javadoc documentation for Event,Profile,MainActivity etc. Redid mainActivity xml to fit properly in the phone's screen. |
 | Johnson Trinh | Implemented homescreen UI/implementation of the buttons to notification, create events, join events, and profile for both with and without BottomScreenView. Updated the figma (storyboard and Mockup) and stories in issues to match the number for admin, and assisted in updating to match halfway checkpoint. Update and track progression on project backlog|
 
+---
 
 ## Week of March 13th
 
@@ -89,6 +90,8 @@ Delegated the task for the next 3 weeks for project part 4
 | AfkShadow  |   |
 | toluLajide  |   |
 
+---
+
 ## Week of March 20th
 | Member  | Task   |
 |------------|------------|
@@ -99,6 +102,8 @@ Delegated the task for the next 3 weeks for project part 4
 | AfkShadow  |   |
 | toluLajide  |   |
 
+---
+
 ## Week of March 27th
 | Member  | Task   |
 |------------|------------|
@@ -108,6 +113,8 @@ Delegated the task for the next 3 weeks for project part 4
 | Galvinn & J6249  | |
 | AfkShadow  |   |
 | toluLajide  |   |
+
+---
 
 ## Week of April 3rd
 | Member  | Task   |
