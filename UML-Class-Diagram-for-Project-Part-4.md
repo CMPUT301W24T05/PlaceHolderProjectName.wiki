@@ -14,3 +14,6 @@ If the images are too small to read, please right-click on them and open them in
 
 ### Organizer Views
 ![Organizer View](https://github.com/CMPUT301W24T05/PlaceHolderProjectName/blob/main/doc/OrganizerView.svg)
+
+### Admin Views
+![Admin View](https://github.com/CMPUT301W24T05/PlaceHolderProjectName/blob/main/doc/AdminView.svg)
