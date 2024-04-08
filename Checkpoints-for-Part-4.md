@@ -40,7 +40,7 @@ Finish everything
 | AfkShadow  | [#32](https://github.com/CMPUT301W24T05/PlaceHolderProjectName/issues/32)✔️ [#53](https://github.com/CMPUT301W24T05/PlaceHolderProjectName/issues/53)✔️ | 20h  | ✔️ |
 | toluLajide  |   |   |
 
-## April 5
+## April 8
 ### Theme for the week
 Testing, Bug testing and polishing
 
