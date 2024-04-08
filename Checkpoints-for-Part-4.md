@@ -48,7 +48,7 @@ Testing, Bug testing and polishing
 | --- | --- | --- | --- |
 | maximum-maxness  |   |   |
 | jubinvillecameron  |   |   |
-| Anthony-Mirza  |  [#115](https://github.com/CMPUT301W24T05/PlaceHolderProjectName/issues/115)✔️ (Also completed view milestone page)✔️ | 20hrs  |
+| Anthony-Mirza  |  [#115](https://github.com/CMPUT301W24T05/PlaceHolderProjectName/issues/115)✔️ (Also completed view milestone page)✔️ | 20hrs  |✔️
 | Galvinn & J6249  |   |   |
 | AfkShadow  |   |   |
 | toluLajide  |   |   |
