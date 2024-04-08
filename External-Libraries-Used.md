@@ -18,4 +18,3 @@
 * [Googleplay Location Grabber](https://developers.google.com/android/guides/releases)
 * [Streetmap tools for android](https://github.com/osmdroid/osmdroid)
 * [OkHttp](https://github.com/square/okhttp)
-* 
