@@ -97,7 +97,7 @@ Delegated the task for the next 3 weeks for project part 4
 |------------|------------|
 | maximum-maxness  |  |
 | jubinvillecameron  | Redid how Images are handled in the database, adding a new class which tracks every single image and upload date. Then did the entirety of the admin page, allowing the user to query through all profiles, events, pictures and allows them to delete them. Made Recycler views for them all which update as you swipe down the page to make sure that we don't just download every single object from the database. |
-| Anthony-Mirza  | |
+| Anthony-Mirza  | Implemented functionality for the organizer to view a list people who have checked into their event as well as viewing a list of people who have signed up for their event. Clicking out of the page and clicking back on it updates the list with the most recent data from the firebase. In summary, I completed issue #41 and #98. |
 | Galvinn & J6249  | Show a map using Open Stree View library with attendees who is willing to show their location when checking in. Finished issue: <US 01.08.01> As an organizer, I want to see on a map where users are checking in from. Also finished issue # 158: Get a list of Registered Users (Interested) in the Event Document |
 | AfkShadow  |   |
 | toluLajide  |   |
