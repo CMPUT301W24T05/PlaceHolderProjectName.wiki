@@ -38,7 +38,7 @@ Finish everything
 | Anthony-Mirza  | [#125](https://github.com/CMPUT301W24T05/PlaceHolderProjectName/issues/125)✔️  [#115](https://github.com/CMPUT301W24T05/PlaceHolderProjectName/issues/115) (wrote multiple tests but will write more next week)✔️    |  20hrs |
 | Galvinn & J6249  |   |   |
 | AfkShadow  | [#32](https://github.com/CMPUT301W24T05/PlaceHolderProjectName/issues/32)✔️ [#53](https://github.com/CMPUT301W24T05/PlaceHolderProjectName/issues/53)✔️ | 20h  | ✔️ |
-| toluLajide  |   |   |
+| toluLajide  | [#42](https://github.com/CMPUT301W24T05/PlaceHolderProjectName/issues/42) ✔️[#173](https://github.com/CMPUT301W24T05/PlaceHolderProjectName/issues/173) |  20h | |
 
 ## April 8
 ### Theme for the week
@@ -51,4 +51,4 @@ Testing, Bug testing and polishing
 | Anthony-Mirza  |  [#115](https://github.com/CMPUT301W24T05/PlaceHolderProjectName/issues/115)✔️ (Also completed view milestone page)✔️ | 20hrs  |✔️
 | Galvinn & J6249  |   |   |
 | AfkShadow  |   |   |
-| toluLajide  |   |   |
+| toluLajide  | [#173](https://github.com/CMPUT301W24T05/PlaceHolderProjectName/issues/173) |  10h | |
