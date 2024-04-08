@@ -110,7 +110,7 @@ Delegated the task for the next 3 weeks for project part 4
 | maximum-maxness  |  |
 | jubinvillecameron  | Added Push notifications as well as outside servers ran through google cloud which allows us to send http requests to the server, so we can handle fire base messaging. Notifications were then revamped since we have a easier way to handle notifications.  |
 | Anthony-Mirza  | Completed major UI revamp for the organizer event menu. Integrated a circular progress bar to display the number of attendees an event had as well as created an animation to beautify the progress bar. Also, began creating more unit test for important model classes such as profile, event,  milestone, etc. I also wrote some initial documentation for some classes I created or refactored. |
-| Galvinn & J6249  | |
+| Galvinn & J6249  | Beautify the map displayed by making the marker bigger. Added a method in the Successful_checked_in_Activity.java (after scanning the QR code) to check if the maximum is reached, if it is reached, it will show a message and go back to the previous page. Create the Event Card View for ogranizer.|
 | AfkShadow  |   |
 | toluLajide  |   |
 
@@ -122,6 +122,6 @@ Delegated the task for the next 3 weeks for project part 4
 | maximum-maxness  |  |
 | jubinvillecameron  | Helped tolu redo milestones, created a database for them as well as created new ways of handling how they are generated and synced with notifications to make sure that they are properly given once the given milestone happens. Fixed bugs with notifications and their adapters in code|
 | Anthony-Mirza  | Created a page to view the current milestones an event achieved in real time. This involved fetching the most recent version of the event object and checking if it had satisfied certain conditions to be eligible for a milestone. I also wrote multiple comprehensive unit tests for the QR code and notifications classes, along others too. I also wrote intent tests for various components of the app's UI and assisted Galvin with UI testing difficulties.|
-| Galvinn & J6249  | |
+| Galvinn & J6249  | Implemented swipte down to refresh. Beautify the UI for Profile Fragment, modify the event Card a bit. Created Test for MainUI intent (navigation among the bottom bar. Created test for EventCreation UI. Write javaDoc comments. |
 | AfkShadow  |   |
 | toluLajide  |   |
