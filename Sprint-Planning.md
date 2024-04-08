@@ -109,7 +109,7 @@ Delegated the task for the next 3 weeks for project part 4
 |------------|------------|
 | maximum-maxness  |  |
 | jubinvillecameron  | Added Push notifications as well as outside servers ran through google cloud which allows us to send http requests to the server, so we can handle fire base messaging. Notifications were then revamped since we have a easier way to handle notifications.  |
-| Anthony-Mirza  | |
+| Anthony-Mirza  | Completed major UI revamp for the organizer event menu. Integrated a circular progress bar to display the number of attendees an event had as well as created an animation to beautify the progress bar. Also, began creating more unit test for important model classes such as profile, event,  milestone, etc. I also wrote some initial documentation for some classes I created or refactored. |
 | Galvinn & J6249  | |
 | AfkShadow  |   |
 | toluLajide  |   |
@@ -121,7 +121,7 @@ Delegated the task for the next 3 weeks for project part 4
 |------------|------------|
 | maximum-maxness  |  |
 | jubinvillecameron  | Helped tolu redo milestones, created a database for them as well as created new ways of handling how they are generated and synced with notifications to make sure that they are properly given once the given milestone happens. Fixed bugs with notifications and their adapters in code|
-| Anthony-Mirza  | |
+| Anthony-Mirza  | Create|
 | Galvinn & J6249  | |
 | AfkShadow  |   |
 | toluLajide  |   |
