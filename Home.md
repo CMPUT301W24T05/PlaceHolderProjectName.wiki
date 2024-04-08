@@ -33,5 +33,5 @@ Welcome to the PlaceHolderProjectName wiki!
 * [Sprint Planning](https://github.com/CMPUT301W24T05/PlaceHolderProjectName/wiki/Checkpoints-for-Part-4)
 * [UML Class Diagram](https://github.com/CMPUT301W24T05/PlaceHolderProjectName/wiki/UML-Class-Diagram-for-Project-Part-4)
 * Javadoc
-
+* [External Libraries Used](https://github.com/CMPUT301W24T05/PlaceHolderProjectName/wiki/External-Libraries-Used)
 
