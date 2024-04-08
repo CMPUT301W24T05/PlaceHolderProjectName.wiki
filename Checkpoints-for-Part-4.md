@@ -11,7 +11,7 @@ Start finishing big functionality
 | jubinvillecameron  | [#55](https://github.com/CMPUT301W24T05/PlaceHolderProjectName/issues/55) ✔️ [#112](https://github.com/CMPUT301W24T05/PlaceHolderProjectName/issues/112) ✔️ [#38](https://github.com/CMPUT301W24T05/PlaceHolderProjectName/issues/38) [#22](https://github.com/CMPUT301W24T05/PlaceHolderProjectName/issues/22) ✔️ [#126](https://github.com/CMPUT301W24T05/PlaceHolderProjectName/issues/126) ✔️  | 18hrs  | ✔️ (Note: Push Notifications not implemented) |
 | Anthony-Mirza  | [#115](https://github.com/orgs/CMPUT301W24T05/projects/1/views/5?pane=issue&itemId=56389370) ✔️  | 15hrs   | ✔️ |
 | Galvinn & J6249  | [#119](https://github.com/CMPUT301W24T05/PlaceHolderProjectName/issues/119)  ✔️  | 18hrs | ✔️  |
-| AfkShadow  | [#120](https://github.com/CMPUT301W24T05/PlaceHolderProjectName/issues/120) [#105](https://github.com/CMPUT301W24T05/PlaceHolderProjectName/issues/105) [#104](https://github.com/CMPUT301W24T05/PlaceHolderProjectName/issues/104)  |  20+ hrs | ✔️ |
+| AfkShadow  | [#120](https://github.com/CMPUT301W24T05/PlaceHolderProjectName/issues/120) [#105](https://github.com/CMPUT301W24T05/PlaceHolderProjectName/issues/105)✔️ [#104](https://github.com/CMPUT301W24T05/PlaceHolderProjectName/issues/104)✔️  |  20+ hrs | ✔️ |
 | toluLajide  | [#44](https://github.com/CMPUT301W24T05/PlaceHolderProjectName/issues/44) [#124](https://github.com/CMPUT301W24T05/PlaceHolderProjectName/issues/124) [#125](https://github.com/CMPUT301W24T05/PlaceHolderProjectName/issues/125)| 18  | ❌|
 
 ## March 27
@@ -24,7 +24,7 @@ Finish all main functionality for the app
 | jubinvillecameron  | [#13](https://github.com/CMPUT301W24T05/PlaceHolderProjectName/issues/13) ✔️ [#12](https://github.com/CMPUT301W24T05/PlaceHolderProjectName/issues/12)✔️ [#11](https://github.com/CMPUT301W24T05/PlaceHolderProjectName/issues/11)✔️ [#10](https://github.com/CMPUT301W24T05/PlaceHolderProjectName/issues/10) ✔️ [#9](https://github.com/CMPUT301W24T05/PlaceHolderProjectName/issues/9) ✔️ [#8](https://github.com/CMPUT301W24T05/PlaceHolderProjectName/issues/8) ✔️ | 18h |✔️ (Admin page is done, looks very ugly) |
 | Anthony-Mirza  | [#41](https://github.com/orgs/CMPUT301W24T05/projects/1/views/5?pane=issue&itemId=53402984) ✔️ [#98](https://github.com/orgs/CMPUT301W24T05/projects/1/views/1?pane=issue&itemId=55777040)✔️| 16h |
 | Galvinn & J6249  | [#43](https://github.com/CMPUT301W24T05/PlaceHolderProjectName/issues/43)✔️ [#158](https://github.com/CMPUT301W24T05/PlaceHolderProjectName/issues/158)✔️  |  10h | ✔️
-| AfkShadow  | [#103](https://github.com/CMPUT301W24T05/PlaceHolderProjectName/issues/103) [#120](https://github.com/CMPUT301W24T05/PlaceHolderProjectName/issues/120) |  18h  |  ✔️ |
+| AfkShadow  | [#103](https://github.com/CMPUT301W24T05/PlaceHolderProjectName/issues/103)✔️ [#120](https://github.com/CMPUT301W24T05/PlaceHolderProjectName/issues/120)✔️ |  18h  |  ✔️ |
 | toluLajide  |   |   |
 
 ## April 3
@@ -37,7 +37,7 @@ Finish everything
 | jubinvillecameron  |   |   |
 | Anthony-Mirza  |   |   |
 | Galvinn & J6249  |   |   |
-| AfkShadow  | [#32](https://github.com/CMPUT301W24T05/PlaceHolderProjectName/issues/32) [#53](https://github.com/CMPUT301W24T05/PlaceHolderProjectName/issues/53) | 20h  | ✔️ |
+| AfkShadow  | [#32](https://github.com/CMPUT301W24T05/PlaceHolderProjectName/issues/32)✔️ [#53](https://github.com/CMPUT301W24T05/PlaceHolderProjectName/issues/53)✔️ | 20h  | ✔️ |
 | toluLajide  |   |   |
 
 ## April 7
