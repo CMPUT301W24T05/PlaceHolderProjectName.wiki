@@ -25,7 +25,7 @@ Finish all main functionality for the app
 | Anthony-Mirza  | [#41](https://github.com/orgs/CMPUT301W24T05/projects/1/views/5?pane=issue&itemId=53402984) ✔️ [#98](https://github.com/orgs/CMPUT301W24T05/projects/1/views/1?pane=issue&itemId=55777040)✔️| 16h |
 | Galvinn & J6249  | [#43](https://github.com/CMPUT301W24T05/PlaceHolderProjectName/issues/43)✔️ [#158](https://github.com/CMPUT301W24T05/PlaceHolderProjectName/issues/158)✔️  |  10h | ✔️
 | AfkShadow  | [#103](https://github.com/CMPUT301W24T05/PlaceHolderProjectName/issues/103)✔️ [#120](https://github.com/CMPUT301W24T05/PlaceHolderProjectName/issues/120)✔️ |  18h  |  ✔️ |
-| toluLajide  |   |   |
+| toluLajide  | [#124](https://github.com/CMPUT301W24T05/PlaceHolderProjectName/issues/124) [#125](https://github.com/CMPUT301W24T05/PlaceHolderProjectName/issues/125)  |  ✔️ |
 
 ## April 3
 ### Theme for the week
