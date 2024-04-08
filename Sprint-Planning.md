@@ -121,7 +121,7 @@ Delegated the task for the next 3 weeks for project part 4
 |------------|------------|
 | maximum-maxness  |  |
 | jubinvillecameron  | Helped tolu redo milestones, created a database for them as well as created new ways of handling how they are generated and synced with notifications to make sure that they are properly given once the given milestone happens. Fixed bugs with notifications and their adapters in code|
-| Anthony-Mirza  | Create|
+| Anthony-Mirza  | Created a page to view the current milestones an event achieved in real time. This involved fetching the most recent version of the event object and checking if it had satisfied certain conditions to be eligible for a milestone. I also wrote multiple comprehensive unit tests for the QR code and notifications classes, along others too. I also wrote intent tests for various components of the app's UI and assisted Galvin with UI testing difficulties.|
 | Galvinn & J6249  | |
 | AfkShadow  |   |
 | toluLajide  |   |
