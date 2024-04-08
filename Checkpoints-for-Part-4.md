@@ -35,7 +35,7 @@ Finish everything
 | --- | --- | --- | --- |
 | maximum-maxness  |   |   |
 | jubinvillecameron  |   |   |
-| Anthony-Mirza  | [#125](https://github.com/CMPUT301W24T05/PlaceHolderProjectName/issues/125)✔️  [#115](https://github.com/CMPUT301W24T05/PlaceHolderProjectName/issues/115) (wrote multiple tests but will write more next week)  |  ✔️  |
+| Anthony-Mirza  | [#125](https://github.com/CMPUT301W24T05/PlaceHolderProjectName/issues/125)✔️  [#115](https://github.com/CMPUT301W24T05/PlaceHolderProjectName/issues/115) (wrote multiple tests but will write more next week)✔️    |  20hrs |
 | Galvinn & J6249  |   |   |
 | AfkShadow  | [#32](https://github.com/CMPUT301W24T05/PlaceHolderProjectName/issues/32)✔️ [#53](https://github.com/CMPUT301W24T05/PlaceHolderProjectName/issues/53)✔️ | 20h  | ✔️ |
 | toluLajide  |   |   |
@@ -48,7 +48,7 @@ Testing, Bug testing and polishing
 | --- | --- | --- | --- |
 | maximum-maxness  |   |   |
 | jubinvillecameron  |   |   |
-| Anthony-Mirza  |  [#115](https://github.com/CMPUT301W24T05/PlaceHolderProjectName/issues/115) |   |
+| Anthony-Mirza  |  [#115](https://github.com/CMPUT301W24T05/PlaceHolderProjectName/issues/115)✔️ (Also completed view milestone page)✔️ | 20hrs  |
 | Galvinn & J6249  |   |   |
 | AfkShadow  |   |   |
 | toluLajide  |   |   |
