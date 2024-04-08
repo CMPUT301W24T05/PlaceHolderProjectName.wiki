@@ -1,4 +1,4 @@
-If the images are too small to read, please right-click on them and open them in a new tab!!
+_Note_: If the images are too small to read, please right-click on them and open them in a new tab!
 
 ### Database (Event/Profile/Notification/Milestone)
 ![Database Diagram](https://github.com/CMPUT301W24T05/PlaceHolderProjectName/blob/main/doc/Database-EventProfileNotiMilestone.svg)
