@@ -120,7 +120,7 @@ Delegated the task for the next 3 weeks for project part 4
 | Member  | Task   |
 |------------|------------|
 | maximum-maxness  |  |
-| jubinvillecameron  | |
+| jubinvillecameron  | Helped tolu redo milestones, created a database for them as well as created new ways of handling how they are generated and synced with notifications to make sure that they are properly given once the given milestone happens. Fixed bugs with notifications and their adapters in code|
 | Anthony-Mirza  | |
 | Galvinn & J6249  | |
 | AfkShadow  |   |
