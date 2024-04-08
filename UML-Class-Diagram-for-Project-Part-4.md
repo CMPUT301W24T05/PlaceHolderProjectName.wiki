@@ -1,1 +1,1 @@
-Insert uml diagram here
+![UML Diagram](https://github.com/CMPUT301W24T05/PlaceHolderProjectName/blob/main/doc/PlaceholderProj-Properties.png)
