@@ -1,7 +1,7 @@
 # Check Points
 will have the user with associated github issues linked to it, and total estimated amount of time to finish.
 
-## March 20
+## March 18
 ### Theme for the week
 Start finishing big functionality 
 
@@ -14,7 +14,7 @@ Start finishing big functionality
 | AfkShadow  | [#120](https://github.com/CMPUT301W24T05/PlaceHolderProjectName/issues/120) [#105](https://github.com/CMPUT301W24T05/PlaceHolderProjectName/issues/105)✔️ [#104](https://github.com/CMPUT301W24T05/PlaceHolderProjectName/issues/104)✔️  |  20+ hrs | ✔️ |
 | toluLajide  | [#44](https://github.com/CMPUT301W24T05/PlaceHolderProjectName/issues/44) [#124](https://github.com/CMPUT301W24T05/PlaceHolderProjectName/issues/124) [#125](https://github.com/CMPUT301W24T05/PlaceHolderProjectName/issues/125)| 18  | ✔️|
 
-## March 27
+## March 25
 ### Theme for the week
 Finish all main functionality for the app
 
@@ -27,7 +27,7 @@ Finish all main functionality for the app
 | AfkShadow  | [#103](https://github.com/CMPUT301W24T05/PlaceHolderProjectName/issues/103)✔️ [#120](https://github.com/CMPUT301W24T05/PlaceHolderProjectName/issues/120)✔️ |  18h  |  ✔️ |
 | toluLajide  | [#124](https://github.com/CMPUT301W24T05/PlaceHolderProjectName/issues/124) [#125](https://github.com/CMPUT301W24T05/PlaceHolderProjectName/issues/125) ✔️ |  18h  |  ✔️ |
 
-## April 3
+## April 1
 ### Theme for the week
 Finish everything
 
@@ -40,7 +40,7 @@ Finish everything
 | AfkShadow  | [#32](https://github.com/CMPUT301W24T05/PlaceHolderProjectName/issues/32)✔️ [#53](https://github.com/CMPUT301W24T05/PlaceHolderProjectName/issues/53)✔️ | 20h  | ✔️ |
 | toluLajide  |   |   |
 
-## April 7
+## April 5
 ### Theme for the week
 Testing, Bug testing and polishing
 
