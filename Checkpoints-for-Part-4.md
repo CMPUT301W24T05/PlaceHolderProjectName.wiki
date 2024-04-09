@@ -50,5 +50,5 @@ Testing, Bug testing and polishing
 | jubinvillecameron  |   |   |
 | Anthony-Mirza  |  [#115](https://github.com/CMPUT301W24T05/PlaceHolderProjectName/issues/115)✔️ (Also completed view milestone page)✔️ | 20hrs  |✔️
 | Galvinn & J6249  | [Issue #182](https://github.com/CMPUT301W24T05/PlaceHolderProjectName/issues/182)✔️ [Issue #184](https://github.com/CMPUT301W24T05/PlaceHolderProjectName/issues/184)✔️ [Issue #191](https://github.com/CMPUT301W24T05/PlaceHolderProjectName/issues/191)✔️ [Issue # 200](https://github.com/CMPUT301W24T05/PlaceHolderProjectName/issues/200)✔️   | 20hr  |✔️ 
-| AfkShadow  |   |   |
+| AfkShadow  |  UML, debugging |  8h |  ✔️
 | toluLajide  | [#173](https://github.com/CMPUT301W24T05/PlaceHolderProjectName/issues/173) |  10h | |
