@@ -34,7 +34,7 @@ Finish everything
 | GitHub Name |  Issues | Estimated Time | Status |
 | --- | --- | --- | --- |
 | maximum-maxness  |   |   |
-| jubinvillecameron  |   |   |
+| jubinvillecameron  | [126](https://github.com/CMPUT301W24T05/PlaceHolderProjectName/issues/126) ✔️ [22](https://github.com/CMPUT301W24T05/PlaceHolderProjectName/issues/22) ✔️  | 18hr  | ✔️ |
 | Anthony-Mirza  | [#125](https://github.com/CMPUT301W24T05/PlaceHolderProjectName/issues/125)✔️  [#115](https://github.com/CMPUT301W24T05/PlaceHolderProjectName/issues/115) (wrote multiple tests but will write more next week)✔️    |  20hrs |
 | Galvinn & J6249  | [Issue 176](https://github.com/CMPUT301W24T05/PlaceHolderProjectName/issues/176)✔️[Issue 99](https://github.com/CMPUT301W24T05/PlaceHolderProjectName/issues/99)✔️[Issue #180](https://github.com/CMPUT301W24T05/PlaceHolderProjectName/issues/180)✔️  | 20h  |✔️ |
 | AfkShadow  | [#32](https://github.com/CMPUT301W24T05/PlaceHolderProjectName/issues/32)✔️ [#53](https://github.com/CMPUT301W24T05/PlaceHolderProjectName/issues/53)✔️ | 20h  | ✔️ |
@@ -47,7 +47,7 @@ Testing, Bug testing and polishing
 | GitHub Name |  Issues | Estimated Time | Status |
 | --- | --- | --- | --- |
 | maximum-maxness  |   |   |
-| jubinvillecameron  |  [204](https://github.com/CMPUT301W24T05/PlaceHolderProjectName/issues/204) ✔️ [210](https://github.com/CMPUT301W24T05/PlaceHolderProjectName/issues/210) ✔️ [161](https://github.com/CMPUT301W24T05/PlaceHolderProjectName/issues/161) ✔️ [126](https://github.com/CMPUT301W24T05/PlaceHolderProjectName/issues/126) ✔️ [22](https://github.com/CMPUT301W24T05/PlaceHolderProjectName/issues/22) ✔️ [17](https://github.com/CMPUT301W24T05/PlaceHolderProjectName/issues/17) ✔️ [42](https://github.com/CMPUT301W24T05/PlaceHolderProjectName/issues/42) ✔️ | 20hrs   | ✔️ |
+| jubinvillecameron  |  [204](https://github.com/CMPUT301W24T05/PlaceHolderProjectName/issues/204) ✔️ [210](https://github.com/CMPUT301W24T05/PlaceHolderProjectName/issues/210) ✔️ [161](https://github.com/CMPUT301W24T05/PlaceHolderProjectName/issues/161) ✔️  [17](https://github.com/CMPUT301W24T05/PlaceHolderProjectName/issues/17) ✔️ [42](https://github.com/CMPUT301W24T05/PlaceHolderProjectName/issues/42) ✔️ | 20hrs   | ✔️ |
 | Anthony-Mirza  |  [#115](https://github.com/CMPUT301W24T05/PlaceHolderProjectName/issues/115)✔️ (Also completed view milestone page)✔️ | 20hrs  |✔️
 | Galvinn & J6249  | [Issue #182](https://github.com/CMPUT301W24T05/PlaceHolderProjectName/issues/182)✔️ [Issue #184](https://github.com/CMPUT301W24T05/PlaceHolderProjectName/issues/184)✔️ [Issue #191](https://github.com/CMPUT301W24T05/PlaceHolderProjectName/issues/191)✔️ [Issue # 200](https://github.com/CMPUT301W24T05/PlaceHolderProjectName/issues/200)✔️   | 20hr  |✔️ 
 | AfkShadow  |  UML, debugging |  8h |  ✔️
