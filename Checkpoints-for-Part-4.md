@@ -35,7 +35,7 @@ Finish everything
 | --- | --- | --- | --- |
 | maximum-maxness  |   |   |
 | jubinvillecameron  | [126](https://github.com/CMPUT301W24T05/PlaceHolderProjectName/issues/126) ✔️ [22](https://github.com/CMPUT301W24T05/PlaceHolderProjectName/issues/22) ✔️  | 18hr  | ✔️ |✔️
-| Anthony-Mirza  | [#125](https://github.com/CMPUT301W24T05/PlaceHolderProjectName/issues/125)✔️  [#115](https://github.com/CMPUT301W24T05/PlaceHolderProjectName/issues/115) (wrote multiple tests but will write more next week)✔️    |  20hrs |
+| Anthony-Mirza  | [#125](https://github.com/CMPUT301W24T05/PlaceHolderProjectName/issues/125)✔️  [#115](https://github.com/CMPUT301W24T05/PlaceHolderProjectName/issues/115) (wrote multiple tests but will write more next week)✔️    |  20hrs |✔️
 | Galvinn & J6249  | [Issue 176](https://github.com/CMPUT301W24T05/PlaceHolderProjectName/issues/176)✔️[Issue 99](https://github.com/CMPUT301W24T05/PlaceHolderProjectName/issues/99)✔️[Issue #180](https://github.com/CMPUT301W24T05/PlaceHolderProjectName/issues/180)✔️  | 20h  |✔️ |
 | AfkShadow  | [#32](https://github.com/CMPUT301W24T05/PlaceHolderProjectName/issues/32)✔️ [#53](https://github.com/CMPUT301W24T05/PlaceHolderProjectName/issues/53)✔️ | 20h  | ✔️ |
 | toluLajide  | [#42](https://github.com/CMPUT301W24T05/PlaceHolderProjectName/issues/42) ✔️[#173](https://github.com/CMPUT301W24T05/PlaceHolderProjectName/issues/173) |  20h | |
