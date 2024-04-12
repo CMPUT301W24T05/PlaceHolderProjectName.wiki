@@ -1,4 +1,4 @@
-Welcome to the PlaceHolderProjectName wiki!
+**Welcome to the PlaceHolderProjectName wiki!**
 
 ## Team Members
 * Max Ritchie                (maximum-maxness)        mwritchi
