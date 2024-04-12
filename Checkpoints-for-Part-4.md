@@ -35,7 +35,7 @@ Finish everything
 | --- | --- | --- | --- |
 | maximum-maxness  | [#116](https://github.com/CMPUT301W24T05/PlaceHolderProjectName/issues/116) ✔️ [#122](https://github.com/CMPUT301W24T05/PlaceHolderProjectName/issues/122) ✔️ [#166](https://github.com/CMPUT301W24T05/PlaceHolderProjectName/issues/166) ✔️ [#104](https://github.com/CMPUT301W24T05/PlaceHolderProjectName/issues/104) ✔️ | 20hrs | ✔️ |
 | jubinvillecameron  | [126](https://github.com/CMPUT301W24T05/PlaceHolderProjectName/issues/126) ✔️ [22](https://github.com/CMPUT301W24T05/PlaceHolderProjectName/issues/22) ✔️  | 18hr  | ✔️ |✔️
-| Anthony-Mirza  | [#125](https://github.com/CMPUT301W24T05/PlaceHolderProjectName/issues/125)✔️  [#115](https://github.com/CMPUT301W24T05/PlaceHolderProjectName/issues/115) (wrote multiple tests but will write more next week)✔️    |  20hrs |✔️
+| Anthony-Mirza  | [#125](https://github.com/CMPUT301W24T05/PlaceHolderProjectName/issues/125)✔️  [#173](https://github.com/CMPUT301W24T05/PlaceHolderProjectName/issues/173)✔️    |  20hrs |✔️
 | Galvinn & J6249  | [Issue 176](https://github.com/CMPUT301W24T05/PlaceHolderProjectName/issues/176)✔️[Issue 99](https://github.com/CMPUT301W24T05/PlaceHolderProjectName/issues/99)✔️[Issue #180](https://github.com/CMPUT301W24T05/PlaceHolderProjectName/issues/180)✔️  | 20h  |✔️ |
 | AfkShadow  | [#32](https://github.com/CMPUT301W24T05/PlaceHolderProjectName/issues/32)✔️ [#53](https://github.com/CMPUT301W24T05/PlaceHolderProjectName/issues/53)✔️ | 20h  | ✔️ |
 | toluLajide  | [#42](https://github.com/CMPUT301W24T05/PlaceHolderProjectName/issues/42) ✔️[#173](https://github.com/CMPUT301W24T05/PlaceHolderProjectName/issues/173) |  20h | |
@@ -48,7 +48,7 @@ Testing, Bug testing and polishing
 | --- | --- | --- | --- |
 | maximum-maxness  | [#167](https://github.com/CMPUT301W24T05/PlaceHolderProjectName/issues/167) ✔️ [#105](https://github.com/CMPUT301W24T05/PlaceHolderProjectName/issues/105) ✔️ [#32](https://github.com/CMPUT301W24T05/PlaceHolderProjectName/issues/32) ✔️ [#182](https://github.com/CMPUT301W24T05/PlaceHolderProjectName/issues/182) ✔️ UML Diagram + Some Testing + Debugging ✔️ Overhaul Main UI ✔️ | 36hrs | ✔️ |
 | jubinvillecameron  |  [204](https://github.com/CMPUT301W24T05/PlaceHolderProjectName/issues/204) ✔️ [210](https://github.com/CMPUT301W24T05/PlaceHolderProjectName/issues/210) ✔️ [161](https://github.com/CMPUT301W24T05/PlaceHolderProjectName/issues/161) ✔️  [17](https://github.com/CMPUT301W24T05/PlaceHolderProjectName/issues/17) ✔️ [42](https://github.com/CMPUT301W24T05/PlaceHolderProjectName/issues/42) ✔️ | 20hrs   | ✔️ |
-| Anthony-Mirza  |  [#115](https://github.com/CMPUT301W24T05/PlaceHolderProjectName/issues/115)✔️ (Also completed view milestone page)✔️ | 20hrs  |✔️
+| Anthony-Mirza  |  [#173](https://github.com/CMPUT301W24T05/PlaceHolderProjectName/issues/173)✔️ (Also completed view milestone page)✔️ | 20hrs  |✔️
 | Galvinn & J6249  | [Issue #182](https://github.com/CMPUT301W24T05/PlaceHolderProjectName/issues/182)✔️ [Issue #184](https://github.com/CMPUT301W24T05/PlaceHolderProjectName/issues/184)✔️ [Issue #191](https://github.com/CMPUT301W24T05/PlaceHolderProjectName/issues/191)✔️ [Issue # 200](https://github.com/CMPUT301W24T05/PlaceHolderProjectName/issues/200)✔️   | 20hr  |✔️ 
 | AfkShadow  |  UML, debugging |  8h |  ✔️
 | toluLajide  | [#173](https://github.com/CMPUT301W24T05/PlaceHolderProjectName/issues/173) |  10h | |
