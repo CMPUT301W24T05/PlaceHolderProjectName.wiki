@@ -1,5 +1,5 @@
 # Check Points
-will have the user with associated github issues linked to it, and total estimated amount of time to finish.
+Includes the member's name alongside their weekly assigned issues, the estimated amount of time to finish their weekly tasks, and their completion state.
 
 ## March 18
 ### Theme for the week
